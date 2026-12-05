@@ -46,7 +46,7 @@ footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px sol
 .row2{display:flex;gap:6px;margin-top:8px}.row2 select{flex:1;font:inherit;font-size:13px;padding:7px;border:1px solid var(--line);border-radius:8px;background:#fff}
 </style></head><body>
 <header>
- <div class="tabs"><span class="tab on" data-tab="dec">Decisions</span><span class="tab" data-tab="ex">Examples <small id="exn"></small></span></div>
+ <div class="tabs"><a class="tab" href="/bible" style="text-decoration:none;color:inherit">📖 Bible</a><span class="tab on" data-tab="dec">Decisions</span><span class="tab" data-tab="ex">Examples <small id="exn"></small></span></div>
  <h1 id="h1">FFC Setter Bible — Decisions</h1>
  <div class="bar"><i id="bar"></i></div>
  <div class="sub"><span id="prog">loading…</span><span class="who">I am <select id="who"><option>B</option><option>Michael</option></select></span></div>
@@ -161,7 +161,7 @@ async function saveEx(){const ids=Object.keys(exDirty);if(!ids.length)return;con
  try{const r=await fetch('/api/edits',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({edits:payload,who:who.value})});const j=await r.json();if(!j.ok)throw new Error(j.error||'save failed');
   for(const id of ids){delete exDirty[id];EDITS[id].ts=j.updated;EDITS[id].who=who.value}const st=$('#status');st.textContent=`Saved ✓ ${new Date().toLocaleTimeString()}${j.commit?' · '+j.commit:''}`;st.className='status'}
  catch(e){const st=$('#status');st.textContent='Not saved — '+e.message+' (tap Save to retry)';st.className='status err'}}
-document.addEventListener('click',e=>{const t=e.target.closest('.tab');if(t){switchTab(t.dataset.tab);return}
+document.addEventListener('click',e=>{const t=e.target.closest('.tab');if(t){if(!t.dataset.tab)return;switchTab(t.dataset.tab);return}
  const c=e.target.closest('.ex-card');if(!c)return;const id=c.dataset.ex;
  if(e.target.closest('[data-exrole="toggle"]')){c.classList.toggle('open');return}
  if(e.target.closest('[data-exrole="flag"]')){const f=!ed(id).flag;setEdit(id,{flag:f});c.classList.toggle('flag',f);const b=e.target.closest('.tb');b.classList.toggle('on',f);b.textContent=f?'🚩 Flagged wrong':'🚩 Flag as wrong';return}

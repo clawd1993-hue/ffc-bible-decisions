@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>FFC Setter Bible</title>
+<style>
+:root{--acc:#111827;--line:#e5e7eb;--muted:#6b7280;--bg:#f9fafb}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 -apple-system,system-ui,Segoe UI,Roboto,sans-serif;color:#111;background:#fff;overflow-wrap:anywhere}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);padding:8px 12px;z-index:5}
+.tabs{display:flex;gap:6px;margin-bottom:6px}.tab{flex:1;text-align:center;padding:8px;border:1px solid var(--line);border-radius:8px;font-weight:600;cursor:pointer;background:#fff;text-decoration:none;color:inherit}.tab.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.search{display:flex;gap:6px}.search input{flex:1;font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:8px}.search button{font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.hint{font-size:12px;color:var(--muted);margin-top:4px}
+nav#toc{padding:10px 12px;border-bottom:1px solid var(--line);background:var(--bg)}nav#toc a{display:inline-block;margin:2px 6px 2px 0;font-size:13px;color:#1d4ed8;text-decoration:none}
+main{padding:12px 12px 80px;max-width:860px;margin:0 auto}
+h1{font-size:22px;margin:18px 0 8px}h2{font-size:19px;margin:28px 0 8px;padding-top:8px;border-top:2px solid var(--acc)}h3{font-size:16px;margin:18px 0 6px}h4{font-size:15px;margin:14px 0 4px}
+blockquote{margin:8px 0;padding:10px 12px;background:#fff7ed;border-left:4px solid #f97316;border-radius:6px;font-size:15px}
+blockquote p{margin:0}
+p{margin:6px 0}ul,ol{padding-left:20px;margin:6px 0}li{margin:3px 0}
+code{background:#f3f4f6;padding:1px 5px;border-radius:4px;font-size:13px}
+table{border-collapse:collapse;width:100%;margin:8px 0;font-size:14px;display:block;overflow-x:auto}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{background:var(--bg)}
+hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+mark{background:#fde047;padding:0 2px}
+.hidden{display:none}
+#count{font-size:12px;color:var(--muted)}
+.top{position:fixed;right:12px;bottom:14px;background:var(--acc);color:#fff;border-radius:20px;padding:8px 14px;font-size:13px;text-decoration:none;opacity:.9}
+</style></head><body>
+<header>
+ <div class="tabs"><a class="tab on" href="/bible">📖 Bible</a><a class="tab" href="/">Decisions</a><a class="tab" href="/#ex">Examples</a></div>
+ <div class="search"><input id="q" placeholder="search a word the lead said, a name, a node (2b, guarantee, refund, Marlene…)"><button id="clr">✕</button></div>
+ <div class="hint"><span id="count"></span> · tap a part below to jump · 🔒 locked · 📝 old bank (facts only) · ⚪ no line yet</div>
+</header>
+<nav id="toc"></nav>
+<main id="main">loading…</main>
+<a href="#top" class="top">↑ top</a>
+<script>
+const $=s=>document.querySelector(s);
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function inline(s){s=esc(s);s=s.replace(/`([^`]+)`/g,'<code>$1</code>');s=s.replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>');s=s.replace(/(^|[^*\w])\*([^*\n]+)\*(?!\w)/g,'$1<em>$2</em>');s=s.replace(/(^|[^_\w])_([^_\n]+)_(?!\w)/g,'$1<em>$2</em>');s=s.replace(/(https?:\/\/[^\s<)]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>');return s}
+function md(src){
+ const lines=src.replace(/\r/g,'').split('\n');let out=[],i=0,list=null,para=[],quote=[],table=[];
+ const flushP=()=>{if(para.length){out.push('<p>'+inline(para.join(' '))+'</p>');para=[]}};
+ const flushL=()=>{if(list){out.push('</'+list+'>');list=null}};
+ const flushQ=()=>{if(quote.length){out.push('<blockquote>'+quote.map(q=>'<p>'+inline(q)+'</p>').join('')+'</blockquote>');quote=[]}};
+ const flushT=()=>{if(table.length){const rows=table.filter(r=>!/^\s*\|?\s*:?-{2,}/.test(r));out.push('<table>'+rows.map((r,k)=>{const cells=r.replace(/^\s*\|/,'').replace(/\|\s*$/,'').split('|');return '<tr>'+cells.map(c=>(k?'<td>':'<th>')+inline(c.trim())+(k?'</td>':'</th>')).join('')+'</tr>'}).join('')+'</table>');table=[]}};
+ const flushAll=()=>{flushP();flushL();flushQ();flushT()};
+ for(;i<lines.length;i++){const l=lines[i];
+  if(/^\s*\|/.test(l)){flushP();flushL();flushQ();table.push(l);continue}else flushT();
+  if(/^>\s?/.test(l)){flushP();flushL();quote.push(l.replace(/^>\s?/,''));continue}else flushQ();
+  let m;
+  if(m=l.match(/^(#{1,4})\s+(.*)/)){flushAll();const n=m[1].length;const id='h'+out.length;out.push(`<h${n} id="${id}">${inline(m[2])}</h${n}>`);continue}
+  if(/^---+\s*$/.test(l)){flushAll();out.push('<hr>');continue}
+  if(m=l.match(/^\s*[-•]\s+(.*)/)){flushP();flushQ();if(list!=='ul'){flushL();list='ul';out.push('<ul>')}out.push('<li>'+inline(m[1])+'</li>');continue}
+  if(m=l.match(/^\s*(\d+)[.)]\s+(.*)/)){flushP();flushQ();if(list!=='ol'){flushL();list='ol';out.push('<ol>')}out.push('<li>'+inline(m[2])+'</li>');continue}
+  if(!l.trim()){flushAll();continue}
+  flushL();para.push(l)}
+ flushAll();return out.join('\n')}
+let RAW='';
+function render(){const main=$('#main');main.innerHTML=md(RAW);
+ const toc=$('#toc');toc.innerHTML=[...main.querySelectorAll('h1,h2')].map(h=>`<a href="#${h.id}">${h.textContent.replace(/^PART\s+/,'P').slice(0,38)}</a>`).join('');
+ $('#count').textContent=`${RAW.length.toLocaleString()} chars · ${main.querySelectorAll('h3').length} blocks`}
+function search(q){const main=$('#main');q=q.trim().toLowerCase();main.querySelectorAll('mark').forEach(m=>m.replaceWith(m.textContent));
+ const blocks=[...main.children];let shown=0;
+ if(!q){blocks.forEach(b=>b.classList.remove('hidden'));$('#count').textContent='';return}
+ // group by heading: a block = heading + following siblings until next heading of same or higher level
+ let groups=[],cur=null;
+ for(const b of blocks){if(/^H[1-4]$/.test(b.tagName)){cur={head:b,lvl:+b.tagName[1],els:[b]};groups.push(cur)}else if(cur)cur.els.push(b);else{cur={head:null,lvl:9,els:[b]};groups.push(cur)}}
+ // show a group if any of its elements match; always show H1/H2 heads
+ for(const g of groups){const hit=g.els.some(e=>e.textContent.toLowerCase().includes(q));const keep=hit||g.lvl<=2;g.els.forEach(e=>e.classList.toggle('hidden',!keep));if(hit&&g.lvl>2)shown++;
+  if(hit){const re=new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi');g.els.forEach(e=>{const w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT);const nodes=[];while(w.nextNode())nodes.push(w.currentNode);nodes.forEach(n=>{if(!re.test(n.nodeValue))return;const span=document.createElement('span');span.innerHTML=esc(n.nodeValue).replace(re,m=>'<mark>'+m+'</mark>');n.replaceWith(span)})})}}
+ $('#count').textContent=shown?`${shown} matching blocks`:'no match'}
+let t;$('#q').addEventListener('input',e=>{clearTimeout(t);t=setTimeout(()=>search(e.target.value),180)});
+$('#clr').onclick=()=>{$('#q').value='';search('')};
+fetch('/api/bible').then(r=>r.text()).then(x=>{RAW=x;render();if(location.hash&&$(location.hash))$(location.hash).scrollIntoView()}).catch(e=>{$('#main').textContent='Failed to load: '+e.message});
+</script></body></html>

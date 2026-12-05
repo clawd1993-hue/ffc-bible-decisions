@@ -1,1 +1,811 @@
-{"examples":[]}
+{
+  "examples": [
+    {
+      "id": "lucia-corna-1116-2c",
+      "lead": "Lucia Corna",
+      "date": "2026-11-16",
+      "node": "2c",
+      "stage": "objection",
+      "leadSaid": "Declined $2k + 50% profit share. Wants FFC resale license (Elite-only). Has SMM 7yrs, Italy, full-time job. Scammed before. Said it felt like a risk.",
+      "setterSent": ["Hey Lucia, straight talk since you've been straight with me 🙏 Maybe Elite isn't for you right now and that's honestly fine. One thing though — you told me you hate the 'post for months and hope' game. Building it all alone next to a full-time job is exactly that. You've already been down that road once. You don't need help building funnels, you're good at that. The only thing you can't build yourself is an offer that's already proven. That's where you actually needed help from us. So honest question, no pressure: what would need to be true for this to feel like a smart move instead of a risk? Genuinely asking, because if there's a version of this that works for you, I'd rather find it with you than keep going back and forth 😊"],
+      "drafts": [],
+      "final": "Hey Lucia, straight talk since you've been straight with me 🙏 Maybe Elite isn't for you right now and that's honestly fine. One thing though — you told me you hate the 'post for months and hope' game. Building it all alone next to a full-time job is exactly that. You've already been down that road once. You don't need help building funnels, you're good at that. The only thing you can't build yourself is an offer that's already proven. That's where you actually needed help from us. So honest question, no pressure: what would need to be true for this to feel like a smart move instead of a risk? Genuinely asking, because if there's a version of this that works for you, I'd rather find it with you than keep going back and forth 😊",
+      "verdict": "✅",
+      "why": "Reverse psychology + lead's own words against the objection + isolate the real value. Classic Hormozi takeaway close. B approved this verbatim."
+    },
+    {
+      "id": "kehau-1116-2d",
+      "lead": "Kehau",
+      "date": "2026-11-16",
+      "node": "2d",
+      "stage": "objection",
+      "leadSaid": "DIY objection — wanted to do it herself. Then asked the price mid-proposal.",
+      "setterSent": ["DIY line used (content unavailable), stitched price-deflection line in front of proposal when she asked price mid-convo"],
+      "drafts": [],
+      "final": "DIY line + price interrupt = stitched deflection line in front of proposal in the SAME message. Never repeat the deflection twice.",
+      "verdict": "✅",
+      "why": "Price interrupt mid-proposal: stitch one deflection line in front, continue the proposal + link in the SAME message. Logged Nov 16 as correct approach. Graded 8/10."
+    },
+    {
+      "id": "patrisia-1118-step2-fail",
+      "lead": "Patrisia",
+      "date": "2026-11-18",
+      "node": "Step 2",
+      "stage": "setting",
+      "leadSaid": "Why-now = 'I need more money' + 2 doubts (complicated setup + ads fear)",
+      "setterSent": ["Invented ack ('Makes sense, needing more money is a real reason') and jumped to the doubts instead of using the script line"],
+      "drafts": [
+        {"text": "Makes sense, needing more money is a real reason — [addressed doubts]", "verdict": "rejected", "note": "MY FAILURE: jumped to doubts, skipped script routing. Correct = 'Just money / second income stream' line: 'Fair! And what would actually change for you if this worked? Not the money itself, what it's for.'"}
+      ],
+      "final": "Fair! And what would actually change for you if this worked? Not the money itself, what it's for.",
+      "verdict": "❌",
+      "why": "Root cause: treated objections as priority, skipped script routing. For every live reply: (1) identify what they just answered, (2) find doc line for that answer, (3) use it verbatim, (4) only then add bank lines for side doubts."
+    },
+    {
+      "id": "rachel-1118-price-mistake",
+      "lead": "Rachel",
+      "date": "2026-11-18",
+      "node": "2a",
+      "stage": "objection",
+      "leadSaid": "Possibly — soft answer after the money isolate",
+      "setterSent": ["Routed to PP card + told B to give the full price ($5k / $2k + 50% profit) in chat"],
+      "drafts": [
+        {"text": "PP card + full price range in chat on a 'possibly'", "verdict": "rejected", "note": "WRONG. 'Possibly/maybe' is NEVER a yes. After isolate, only a clear YES goes to proof+proposal. Soft answer → Fit: 'what would need to happen for that possibly to be a yes for you?' Never jump to PP card / price on a maybe."}
+      ],
+      "final": "What would need to happen for that possibly to be a yes for you?",
+      "verdict": "❌",
+      "why": "Price/PP on a soft answer = answering an objection she didn't make. Correct order: soft answer → Fit question → only then proposal. Price only on a 2nd direct ask or burned lead who asked repeatedly."
+    },
+    {
+      "id": "rachel-1118-price-third-ask",
+      "lead": "Rachel",
+      "date": "2026-11-18",
+      "node": "2a price ladder",
+      "stage": "objection",
+      "leadSaid": "3rd price ask — 'how much / can I afford this?'",
+      "setterSent": ["In full transparency it's not one fixed number, it comes down to what fits your situation, and that's what she goes through with you on the call. By the end you'll know if it's a good fit on both sides, either way. Here's the link, it takes only 2 minutes to register. Grab a time this week you know you'll make 👇"],
+      "drafts": [
+        {"text": "not dodging you / no one number I can give", "verdict": "rejected", "note": "B rejected these drafts — too apologetic/dodgy sounding"},
+        {"text": "In full transparency it's not one fixed number, it comes down to what fits your situation, and that's what she goes through with you on the call. By the end you'll know if it's a good fit on both sides, either way. Here's the link, it takes only 2 minutes to register. Grab a time this week you know you'll make 👇", "verdict": "approved", "note": "B's wording — Hormozi 'fit on both sides', end with link command on 3rd price ask"}
+      ],
+      "final": "In full transparency it's not one fixed number, it comes down to what fits your situation, and that's what she goes through with you on the call. By the end you'll know if it's a good fit on both sides, either way. Here's the link, it takes only 2 minutes to register. Grab a time this week you know you'll make 👇",
+      "verdict": "✅",
+      "why": "Price 3rd-ask line (B wording). After 1st ask = packages line, 2nd ask = packages + payment structures hint, 3rd = this line + link. Never give a number."
+    },
+    {
+      "id": "jonathan-seok-1118-self-booked-gate",
+      "lead": "Jonathan Seok",
+      "date": "2026-11-18",
+      "node": "self-booked C gate",
+      "stage": "setting",
+      "leadSaid": "Form: unemployed, <$1k, no credit, just researching. C gate sent → 'yes in future i will need saving goal and for now i am listening to lesson'",
+      "setterSent": ["of course… ask anything", "PP LINE: 'we do offer payment plan options… even with a tailored payment plan that fits you best?' → he opened up about his fitness biz losing money"],
+      "drafts": [],
+      "final": "PP line after 'future thing' answer = standard step. Don't release on first 'future'. Add PP message → they open up. If they booked at the very beginning (no convo), still run full script questions later in the chat — the answers are closer notes.",
+      "verdict": "✅",
+      "why": "Jonathan: form said UQ but chat said business owner, spent $100k on courses, 'would love to hear about it'. Form = filter 1, gate = filter 2, convo after gate = truth. Helping with lesson Qs built trust and kept him engaged."
+    },
+    {
+      "id": "virginia-alexandra-1120-outcome5",
+      "lead": "Virginia Alexandra",
+      "date": "2026-11-20",
+      "node": "outcome 5",
+      "stage": "post-call",
+      "leadSaid": "DECLINED after call. 'Going with the training I purchased, where I want to focus my energy'",
+      "setterSent": ["And honestly, we never got to chat before the call, so I'm curious. What were you hoping this would do for you when you first signed up?"],
+      "drafts": [
+        {"text": "Various openers with 'sounds like it clicked' and softeners", "verdict": "rejected", "note": "B: no softeners. Opener = plain restate of their situation + Hormozi flat question."},
+        {"text": "And honestly, we never got to chat before the call, so I'm curious. What were you hoping this would do for you when you first signed up?", "verdict": "approved", "note": "Outcome 5 cold-convo opener — when setter never had a real chat before the call"}
+      ],
+      "final": "And honestly, we never got to chat before the call, so I'm curious. What were you hoping this would do for you when you first signed up?",
+      "verdict": "✅",
+      "why": "Post-call cold-convo opener (Outcome 5). Used when setter never connected with the lead before the call. Gets their words, opens the real objection."
+    },
+    {
+      "id": "mary-beth-watts-1120-opener",
+      "lead": "Mary Beth Watts",
+      "date": "2026-11-20",
+      "node": "green Msg1 opener",
+      "stage": "booking",
+      "leadSaid": "Sent a voice note — interested, wants to hear setup + investment + payment plans, 'don't have a lot to invest'. Husband retires Aug 2027, $225k debt.",
+      "setterSent": ["Yeah that's a lot of moving parts. And you've got a real clock ticking, let me show you what a few of our students did 👇"],
+      "drafts": [
+        {"text": "Love that [opener]", "verdict": "rejected", "note": "B rule: opener must NOT be 'Love that' after a hardship message"},
+        {"text": "Draft 2 — unknown", "verdict": "rejected", "note": "4th try before B approved"},
+        {"text": "Draft 3 — unknown", "verdict": "rejected", "note": "4th try"},
+        {"text": "Yeah that's a lot of moving parts. And you've got a real clock ticking, let me show you what a few of our students did 👇", "verdict": "approved", "note": "4th attempt. B rule: acknowledge their actual pain (debt + deadline), not generic opener"}
+      ],
+      "final": "Yeah that's a lot of moving parts. And you've got a real clock ticking, let me show you what a few of our students did 👇",
+      "verdict": "✅",
+      "why": "4 rewrites before B approved. Key rule: after a hardship VN, never 'Love that'. Pick their actual pain point (clock ticking, debt) and reflect it back."
+    },
+    {
+      "id": "teresa-graham-1120-booking-confirm",
+      "lead": "Teresa Graham",
+      "date": "2026-11-20",
+      "node": "booking confirm",
+      "stage": "booking",
+      "leadSaid": "Self-booked. Gate answer 'If the numbers are doable' = closer's objection, not setter's. B: don't touch price in chat.",
+      "setterSent": ["Totally makes sense, and that's exactly what tomorrow's call is for 🙌 She'll walk you through the whole setup, we build your site, load it with proven products, and set up your first ad so you're generating sales in days, not months. Here's what that looks like for real people 👇 [proof] Every student you see there started exactly where you are. The call tomorrow is where you'll see the numbers, the packages, and what fits your situation best. Make sure you're there, spots like this don't come around often 💪"],
+      "drafts": [],
+      "final": "Totally makes sense, and that's exactly what tomorrow's call is for 🙌 She'll walk you through the whole setup, we build your site, load it with proven products, and set up your first ad so you're generating sales in days, not months. Here's what that looks like for real people 👇 [proof] Every student you see there started exactly where you are. The call tomorrow is where you'll see the numbers, the packages, and what fits your situation best. Make sure you're there, spots like this don't come around often 💪",
+      "verdict": "⚠️",
+      "why": "'spots like this don't come around often' = borderline fake scarcity (banned Nov 18). I wrote it, B didn't flag it. Don't reuse. Rest of the message is correct booking confirm format."
+    },
+    {
+      "id": "wendy-arellano-1120-isolate",
+      "lead": "Wendy Ann Arellano",
+      "date": "2026-11-20",
+      "node": "yellow/objection",
+      "stage": "objection",
+      "leadSaid": "'Please give me the details and I might consider it'",
+      "setterSent": ["[Proof shown directly — no isolate]"],
+      "drafts": [],
+      "final": "'Give me the details' = skip the isolate, go straight to proof. The lead answered the gate themselves — don't ask again what they already said.",
+      "verdict": "✅",
+      "why": "B confirmed: 'give me the details' = skip isolate, show proof. Rule: don't ask what the lead already told you. After proof, ask for the yes before sending the link."
+    },
+    {
+      "id": "marlene-1121-too-expensive",
+      "lead": "Marlene",
+      "date": "2026-11-21",
+      "node": "2a side case",
+      "stage": "objection",
+      "leadSaid": "Retired couple, bought 2x + VIP, 20 bare pings Oct-Nov, named her yes ('done for me + pay back from sales'). Bev sent generic proposal → 'No thank you. Too expensive' (never heard a price)",
+      "setterSent": ["[Locked recovery line — verbatim in SCRIPT-VERBATIM]"],
+      "drafts": [
+        {"text": "Generic proposal", "verdict": "rejected", "note": "WRONG. Lead had already named her condition. Answer the named condition in their words, never the generic proposal."}
+      ],
+      "final": "Marlene locked recovery line (SCRIPT-VERBATIM 23:02). Rule: 'too expensive' before any price + lead already named their condition → answer the condition, not the price. 'Compared to what?' softened to 'What are you comparing it to?' 'Sounds good?' dropped (two asks).",
+      "verdict": "✅",
+      "why": "Critical rule: when a lead says 'too expensive' but hasn't heard a price yet — don't defend price, ask 'what are you comparing it to?' Then answer their actual named condition. Never the generic proposal after a named condition."
+    },
+    {
+      "id": "ejanista-1121-guarantee",
+      "lead": "Ejanista",
+      "date": "2026-11-21",
+      "node": "2c guarantee",
+      "stage": "objection",
+      "leadSaid": "Finally open — 'wanted to try, afraid of scam'",
+      "setterSent": ["[2c guarantee line verbatim] + 'let's find out properly instead of guessing… Monday or Tuesday?' — both in ONE message"],
+      "drafts": [],
+      "final": "2c guarantee line (SCRIPT-VERBATIM) + assumptive day pick in ONE message. When fear of scam is the objection: guarantee line + day pick together, don't wait.",
+      "verdict": "✅",
+      "why": "Scam/trust objection → guarantee block + assumptive day pick in one message. Sending them separately risks a second no before the booking."
+    },
+    {
+      "id": "cyneman-wood-1121-pp-locked",
+      "lead": "Cyneman Wood",
+      "date": "2026-11-21",
+      "node": "post-call PP",
+      "stage": "post-call",
+      "leadSaid": "Post-call: Salomé said UQ, no money. Bev asked PP → 'Not yet!'",
+      "setterSent": ["B's locked PP line (4×$500, 'we don't normally do this')"],
+      "drafts": [],
+      "final": "B's post-call PP line: 4×$500, 'we don't normally do this' (verbatim in SCRIPT-VERBATIM). RULE: always ask PP before 🔴. Closer's UQ note is NOT the lead's final answer.",
+      "verdict": "✅",
+      "why": "RULE (B, locked 11-21): always ask PP before 🔴. The closer saying 'UQ, no money' doesn't end the setter's job. Lead said 'Not yet!' — that's a live response, not a no."
+    },
+    {
+      "id": "julia-sarah-1123-post-call-guarantee",
+      "lead": "Julia/Sarah",
+      "date": "2026-11-23",
+      "node": "outcome 4a money",
+      "stage": "post-call",
+      "leadSaid": "Post-call: lead says 'price range + no guarantee'. B: belief is real, money is cover. Closer already offered the $2k + 50%-of-profit split on the call.",
+      "setterSent": ["[Plan line] + [Full guarantee line in its own bubble] + 'is the $2,000 to get started something you could actually do?'"],
+      "drafts": [],
+      "final": "Msg 1 (plan line in own bubble) + Msg 2 (full guarantee in own bubble) + 'is the $2,000 to get started something you could actually do?' RULE: when belief is the real objection and money is the cover — full guarantee gets its own bubble, not stitched into the same message.",
+      "verdict": "✅",
+      "why": "Julia rule: when the closer already offered the split on the call — the setter's job is belief, not price. Full guarantee in its own bubble, then the direct ask. Only use when closer's note confirms split was offered."
+    },
+    {
+      "id": "lesia-1123-outcome7-noshow",
+      "lead": "Lesia",
+      "date": "2026-11-23",
+      "node": "outcome 7",
+      "stage": "outcome",
+      "leadSaid": "No-show AND no Step-1 conversation with setter ever happened",
+      "setterSent": ["[B's locked line from SCRIPT-VERBATIM 23:20]"],
+      "drafts": [],
+      "final": "Outcome 7 sub-case: no-showed + setter never had Step-1 convo. B LOCKED line (verbatim in SCRIPT-VERBATIM 2026-11-23 20:16). Different from standard no-show because there's no existing relationship to reference.",
+      "verdict": "✅",
+      "why": "No-show AND no setter convo = the Lesia line. Use when there's genuinely never been a real chat. Standard no-show line assumes some prior rapport."
+    },
+    {
+      "id": "darren-1123-price-slip",
+      "lead": "Darren",
+      "date": "2026-11-23",
+      "node": "price rule",
+      "stage": "setting",
+      "leadSaid": "B confirmed the price in chat ($2k-$5k range) during Darren's thread",
+      "setterSent": ["$2k–$5k range given in chat"],
+      "drafts": [],
+      "final": "NEVER. No price in chat. No range. No matter how many times they ask or how burned they are. Price lives on the call only.",
+      "verdict": "❌",
+      "why": "My slip. The '2nd ask = range framed' rule was MY generalisation from the Isaura exception (a one-off B decision). NOT Hormozi. B's hard rule: setter never discusses price. Exception = only if B explicitly decides for a specific burned lead who asked 3+ times and link is unopened."
+    },
+    {
+      "id": "cara-sweigart-1123-trust-objection",
+      "lead": "Cara Sweigart",
+      "date": "2026-11-23",
+      "node": "2c trust",
+      "stage": "objection",
+      "leadSaid": "'Not if she's going to try selling me more'",
+      "setterSent": ["I understand Cara, after your previous experience it's smart to be cautious. You said last time… no one to sit down with you 1-1… That's the exact part Salomé goes through… So let me not sell you anything here. What would actually need to be true for this to be a yes for you?"],
+      "drafts": [],
+      "final": "I understand Cara, after your previous experience it's smart to be cautious. You said last time… no one to sit down with you 1-1… That's the exact part Salomé goes through… So let me not sell you anything here. What would actually need to be true for this to be a yes for you?",
+      "verdict": "✅",
+      "why": "Trust objection after a burned experience: validate the caution with their own words, state the call is different (1-1), 'let me not sell you anything', then the 2c close question. Disarms resistance before closing."
+    },
+    {
+      "id": "dana-1123-warm-hold",
+      "lead": "Dana",
+      "date": "2026-11-23",
+      "node": "post-call warm hold",
+      "stage": "post-call",
+      "leadSaid": "Post-call: no approval, partner can't co-sign, savings gone to move",
+      "setterSent": ["check back in January… message me sooner, straight back with Salomé 💪", "B's deposit heads-up: Elite price rise in new year, $100 deposit to lock rate"],
+      "drafts": [],
+      "final": "Warm hold: 'check back in January, message me sooner and I'll put you straight back with Salomé 💪' + deposit heads-up line ($100 locks today's rate, price rising in new year). Keep the door open with the deposit mechanic.",
+      "verdict": "✅",
+      "why": "Post-call warm hold pattern: human exit + 'message me sooner' invite + deposit heads-up as a soft urgency lever. Jan check-in NOT auto-scheduled — log the date and trigger manually."
+    },
+    {
+      "id": "alicia-1123-elite-slip",
+      "lead": "Alicia",
+      "date": "2026-11-23",
+      "node": "Elite explanation",
+      "stage": "setting",
+      "leadSaid": "Beta test + free offer + $27 offer in progress. Michael's VN came through twice, silent.",
+      "setterSent": ["[Framed it as 'run your own offer on top' of Elite]"],
+      "drafts": [
+        {"text": "framed Elite as 'run your own offer on top'", "verdict": "rejected", "note": "MY SLIP. Elite = resell OUR offer (the FFC). Their own product = optional mentorship content (AI digital product). NOT the pitch. Never say 'run your own offer on top' as the Elite value prop."}
+      ],
+      "final": "Elite = license to resell the FFC (the exact challenge they bought) + team builds store + proven ad + 1-1 support. Their own product = optional mentorship add-on. Never pitch 'run your own offer on top' as the Elite value.",
+      "verdict": "❌",
+      "why": "Elite rule: Elite product IS the FFC resale license. 50+ DFY products = VIP only. 'Your own product' = optional mentorship content, not the core pitch. Lead-facing line must never say 'we'll help you sell your own offer.'"
+    },
+    {
+      "id": "manuraj-1125-haggle",
+      "lead": "Manuraj",
+      "date": "2026-11-25",
+      "node": "post-call price haggle",
+      "stage": "post-call",
+      "leadSaid": "'Fine with your approach but Brenda offered $1.6k / $400 a month' — haggling on the price. '50 products'. 6× 'you there?'",
+      "setterSent": ["Hey Manuraj, yes I'm here! So the structure I sent you is as far as we go on it, and the build starts once the $2k is fully paid. One thing to clear up though, because you mentioned your own products. With Elite the product is the FFC so you'd be getting a license to resell it, the exact thing you bought, and keep 100% of the sales. But down the road, once you've learned the whole system and the ads, you can definitely run your own products through it. Does that make sense? If so, I'll send you the first payment link and we get you moving."],
+      "drafts": [],
+      "final": "Hey Manuraj, yes I'm here! So the structure I sent you is as far as we go on it, and the build starts once the $2k is fully paid. One thing to clear up though, because you mentioned your own products. With Elite the product is the FFC so you'd be getting a license to resell it, the exact thing you bought, and keep 100% of the sales. But down the road, once you've learned the whole system and the ads, you can definitely run your own products through it. Does that make sense? If so, I'll send you the first payment link and we get you moving.",
+      "verdict": "✅",
+      "why": "Haggle rule: never acknowledge the haggled number, never 'same for everyone', never repeat the PP. Correct the Elite misunderstanding (product = FFC resell, not their own products). Then conditional close: 'Does that make sense? If so, I'll send the link.' 2nd haggle → 'structure doesn't change' + stop."
+    },
+    {
+      "id": "mary-beth-1125-no-upfront",
+      "lead": "Mary Beth Watts",
+      "date": "2026-11-25",
+      "node": "post-call objection chain",
+      "stage": "post-call",
+      "leadSaid": "Chain: (1) 'everything, life is expensive, $5k + $20/day' → (2) guarantee ask → (3) 'can you take the entire $5k from profits, nothing upfront?'",
+      "setterSent": [
+        "1) 'compared to what?' (Msg 1 sent 15:40)",
+        "2) 'I get that you're trying to climb out, not dig deeper 🙏 But you told me you believe this works and you're 1000% in, so the only question is whether it would work for you. And if nothing changes, are you going to be in the same position this time next year?'",
+        "3) [guarantee answer with 'the last people who promised you that are the reason you're asking' + Elite guarantee line + 'rest only out of profit, we're betting on your results' + 'anything else that would stop you?']",
+        "4) B FINAL (locked): 'not something we do' + PT analogy + '$500 discount from Michael' + flexible + link ask"
+      ],
+      "drafts": [],
+      "final": "B's locked final (SCRIPT-VERBATIM 2026-11-25 17:08): 'not something we do' + PT analogy + '$500 discount from Michael' + flexible payment + link ask. If she says no to this → 🔴, January, no 5th offer.",
+      "verdict": "✅",
+      "why": "Post-call objection chain: 'compared to what' → belief dig → guarantee + 'are you betting on results' → then the final. RULE: 4-message chain is the max. No 5th offer. The $1,500 was a price cut (B's call), framed as '$500 discount from Michael' — always frame discounts as something gained."
+    },
+    {
+      "id": "mary-beth-1125-belief-line",
+      "lead": "Mary Beth Watts",
+      "date": "2026-11-25",
+      "node": "belief objection",
+      "stage": "post-call",
+      "leadSaid": "4 money nos, then 'unless you can guarantee I make it back immediately'",
+      "setterSent": ["I get that you're trying to climb out, not dig deeper 🙏 But you told me you believe this works and you're 1000% in, so the only question is whether it would work for you. And if nothing changes, are you going to be in the same position this time next year?"],
+      "drafts": [],
+      "final": "I get that you're trying to climb out, not dig deeper 🙏 But you told me you believe this works and you're 1000% in, so the only question is whether it would work for you. And if nothing changes, are you going to be in the same position this time next year?",
+      "verdict": "✅",
+      "why": "B's belief line: label (climbing out not digging deeper) + their own words ('1000% in', 'believe this works') + cost-of-inaction question. NEVER mention their debt figure in the line. Lock the belief first, then handle money."
+    },
+    {
+      "id": "vivian-1125-2b-correction",
+      "lead": "Vivian",
+      "date": "2026-11-25",
+      "node": "2b",
+      "stage": "setting",
+      "leadSaid": "Benefits only, broke + debt, free store + IG live. Gate → 'I don't have anything but time to invest right now'",
+      "setterSent": ["2b Msg 1 (B confirmed this is 2b, not 🔴)"],
+      "drafts": [
+        {"text": "🔴 red line", "verdict": "rejected", "note": "MY ERROR. I said 🔴. B corrected: 'nothing to invest' = 2b trigger, not 🔴. 2b is for no income/no money. 3 msgs max, no number/PP, 🔴 only after all 3 msgs."}
+      ],
+      "final": "2b Msg 1 → Msg 2 → Msg 3 → only then 🔴 if still no. RULE: ANY 'nothing to invest' wording = 2b trigger, not immediate 🔴. 3rd correction on this exact point (B confirmed Nov 25).",
+      "verdict": "❌",
+      "why": "Critical: 'nothing to invest' = 2b, never direct 🔴. B corrected this 3 times. The 2b sequence is 3 messages before you can go 🔴. Setter's job is to show value and confirm the belief test first."
+    },
+    {
+      "id": "chris-uk-1125-post-call-2a",
+      "lead": "Chris (UK)",
+      "date": "2026-11-25",
+      "node": "post-call 2a",
+      "stage": "post-call",
+      "leadSaid": "Booked unqualified (gate skipped), Salomé: renovating, 'didn't expect to invest, came for info', PPs not doable. 'Too rich for me at this time' = 2a trigger.",
+      "setterSent": ["Sure no worries, let me know if you have any questions along the way 💪 Just curious, you mentioned the other courses lacked something once you went to implement. What was it that was missing, the info, or the support after you invested?"],
+      "drafts": [],
+      "final": "Sure no worries, let me know if you have any questions along the way 💪 Just curious, you mentioned the other courses lacked something once you went to implement. What was it that was missing, the info, or the support after you invested?",
+      "verdict": "✅",
+      "why": "B's final (sent 16:57). Post-call 'too expensive' + open loop (setter never asked what was missing). Soft exit + re-open with the 'what was missing' Q. If support → belief test → PP once → no → 🔴 + date."
+    },
+    {
+      "id": "joel-eu-1126-500x4",
+      "lead": "Joel",
+      "date": "2026-11-26",
+      "node": "2a EU payment",
+      "stage": "setting",
+      "leadSaid": "Dentist assistant, degree done, €500/month × 4 = €2k. Had call Oct 11, no money then. 10/10 serious.",
+      "setterSent": ["That works! What time suits you today to jump on a call with Salomé and get it sorted?"],
+      "drafts": [],
+      "final": "That works! What time suits you today to jump on a call with Salomé and get it sorted?",
+      "verdict": "✅",
+      "why": "EU lead + 4×€500 = €2k internal split = standard, works immediately. When the payment structure aligns: skip the proof/pitch, go straight to booking. 'What time suits you today?' = assumptive close."
+    },
+    {
+      "id": "fabian-1126-bereavement",
+      "lead": "Fabian",
+      "date": "2026-11-26",
+      "node": "reschedule / exceptional",
+      "stage": "booking",
+      "leadSaid": "Grandma died",
+      "setterSent": ["Oh Fabian, I'm really sorry to hear that 🙏 Please don't give the call a second thought, that can wait. Be with your family. I'll keep a spot open for you with Salomé for when things settle, would sometime next week feel okay, or shall I check back in with you a bit later?"],
+      "drafts": [
+        {"text": "Various reschedule drafts", "verdict": "rejected", "note": "Script's 'lock it in right now so it doesn't drift' = wrong tone for bereavement"},
+        {"text": "Oh Fabian, I'm really sorry to hear that 🙏 Please don't give the call a second thought, that can wait. Be with your family. I'll keep a spot open for you with Salomé for when things settle, would sometime next week feel okay, or shall I check back in with you a bit later?", "verdict": "approved", "note": "Human bereavement response — take the offer completely off the table, give them space"}
+      ],
+      "final": "Oh Fabian, I'm really sorry to hear that 🙏 Please don't give the call a second thought, that can wait. Be with your family. I'll keep a spot open for you with Salomé for when things settle, would sometime next week feel okay, or shall I check back in with you a bit later?",
+      "verdict": "✅",
+      "why": "Bereavement = exceptional case. Script's urgency rules don't apply. Take the offer off the table completely, be human first. One soft question at the end only ('next week or check back later?')."
+    },
+    {
+      "id": "graham-1126-genuine-uq",
+      "lead": "Graham (Gray)",
+      "date": "2026-11-26",
+      "node": "post-call UQ nurture",
+      "stage": "post-call",
+      "leadSaid": "Post-call Salomé (Nov 4): '$2k USD no capital, PP $500 = $800 AUD way out of range, I'll build it myself'. Nov 24 check-in: 'not started, letting things distract me, 2 hrs on it now'. Nov 26: laptop Q",
+      "setterSent": ["Label the doing-it-alone stall without pitching. 'First products up = only goal this week.' Screenshot ask. One Q: 'what keeps pulling you off it, work or life at home?'"],
+      "drafts": [],
+      "final": "Label the doing-it-alone stall (no pitch) + 'first products up = only goal this week' + screenshot ask + one question. RULE: Genuine UQ from closer's note = never re-raise money, nurture only. 3-week progress check-ins. Reopen only if HE says situation changed.",
+      "verdict": "✅",
+      "why": "Genuine UQ confirmed by closer's note + all financing explored. RULE: never re-raise money with a genuine UQ. Nurture = help them make progress with the challenge, check in on that, stay warm. The opening comes from them, not from you."
+    },
+    {
+      "id": "danielle-1126-green",
+      "lead": "Danielle",
+      "date": "2026-11-26",
+      "node": "gate routing",
+      "stage": "setting",
+      "leadSaid": "Own business, watched all videos, why-now → 'Stability'. Gate answer: 'depends on how big the investment'",
+      "setterSent": ["[🟢 Msg 1 + proof + Msg 2 with packages line stitched in]"],
+      "drafts": [
+        {"text": "Routed to price/2a", "verdict": "rejected", "note": "MY MISTAKE. B corrected: 'depends on how big the investment' from an own-business lead = 🟢 (she's going to invest, just asking about size). Not price objection / 2a. Rule: own business + 'depends on investment' = green gate."}
+      ],
+      "final": "🟢 Msg 1 (stability + proof) + Msg 2 with packages line stitched in. 'Depends on how big the investment' from an own-business lead = green, not yellow/price.",
+      "verdict": "❌",
+      "why": "Misrouted to 2a. B corrected: 'depends on how big the investment' = she WILL invest, just wants to know the range before committing. That's a green gate, not a price objection. Rule: read the frame, not just the trigger word."
+    },
+    {
+      "id": "kimberly-rogers-1126-burnedout-rule",
+      "lead": "Kimberly Rogers",
+      "date": "2026-11-26",
+      "node": "Step 1 routing",
+      "stage": "setting",
+      "leadSaid": "'Burned out and seeing many others do it'",
+      "setterSent": ["[Correct: asked setup Q first]"],
+      "drafts": [
+        {"text": "Routed as job-stress branch", "verdict": "rejected", "note": "'Burned out' ≠ 'burned before'. Burned out = exhausted from current life. Burned/scammed = paid for a course and got nothing. Different branches."}
+      ],
+      "final": "'Burned out' = exhausted, not scammed. Ask setup Q before routing any branch. 'Tried before' at Step 1 = tried building something online, NOT necessarily paid for a course. Don't skip the course Q (Step 3).",
+      "verdict": "⚠️",
+      "why": "Three rules from this case: (1) 'burned out' ≠ 'burned before', (2) 'tried before' at Step 1 ≠ paid for a course, (3) 'burned out' from vague why-now → always ask setup Q first before routing."
+    },
+    {
+      "id": "jayesh-1127-going-through-videos",
+      "lead": "Jayesh (Uncut & Unfiltered)",
+      "date": "2026-11-27",
+      "node": "Step 1 → Step 2",
+      "stage": "setting",
+      "leadSaid": "'I am going through all the videos on the website. I am traveling at the same time so not able to proceed with complex setup. Will keep you posted as I am ready'",
+      "setterSent": [
+        "Nice, so you've already had a look around — that makes this easier 🙌 Let me send you a quick voice note first",
+        "[VN]",
+        "And why now? What changed recently that made you go 'ok, I need to figure this out' this month rather than next year?"
+      ],
+      "drafts": [
+        {"text": "Any reply to 'complex setup'", "verdict": "rejected", "note": "DO NOT touch the 'complex setup' objection yet. Not on script at this stage. Get WHY NOW first."},
+        {"text": "'Have you watched the first video?'", "verdict": "rejected", "note": "He already told you he's going through them. Skip that Q. Don't ask what they already told you."}
+      ],
+      "final": "Bridge ('you've already had a look around') → VN → WHY NOW. Never ask 'have you watched the first video' if they just said they're going through them. Never address 'complex setup' until after WHY NOW.",
+      "verdict": "✅",
+      "why": "Rule: don't ask what they already told you. If they say they're going through the videos, skip 'have you watched the first video?' and go to WHY NOW. Handle 'complex setup' at the right node, not early."
+    },
+    {
+      "id": "ioana-hunny-1127-gate-rule",
+      "lead": "Ioana (Hunny Hunny)",
+      "date": "2026-11-27",
+      "node": "Step 3/GATE",
+      "stage": "setting",
+      "leadSaid": "Solo mum of 4, studying, beginner. After tried-before branch → asked 'how does this work, guide me step by step'",
+      "setterSent": ["[GATE question — not an answer to 'guide me step by step']"],
+      "drafts": [
+        {"text": "[Answering 'guide me step by step']", "verdict": "rejected", "note": "'How does it work / guide me step by step' = buying signal, not a question to answer. GATE first, explain second."}
+      ],
+      "final": "GATE is never skipped. 'How does it work?' / 'guide me step by step' / 'what do I paid for?' = buying signal. Send GATE first, then explain on the call. Ack: 'Okay, so this is the first time you're taking it seriously — makes sense to be cautious then.' Then GATE.",
+      "verdict": "✅",
+      "why": "GATE rule: even a strong buying signal like 'guide me step by step' doesn't skip the gate. The gate is what determines the conversation path. Answer the question on the call, not in chat."
+    },
+    {
+      "id": "cara-1127-elite-meaning",
+      "lead": "Cara Sweigart",
+      "date": "2026-11-27",
+      "node": "Elite explanation",
+      "stage": "setting",
+      "leadSaid": "Agreed to call 'with understanding it's coaching not a sales pitch' → then revealed she's already promoting her own digital product, getting views/followers but no sales in 2 weeks",
+      "setterSent": ["You're already getting the views and the followers in 2 weeks and that is actually the hardest part. The issue isn't you, it's the offer. With Elite we give you the license to resell the exact challenge you're doing right now, we build your store, set you up with our top performing ad and you have someone in your corner the whole way through. You keep 100% of the sales. That's what the call with Salomé is for, to show you exactly how that looks for your situation. Would this week work? 💪"],
+      "drafts": [],
+      "final": "You're already getting the views and the followers in 2 weeks and that is actually the hardest part. The issue isn't you, it's the offer. With Elite we give you the license to resell the exact challenge you're doing right now, we build your store, set you up with our top performing ad and you have someone in your corner the whole way through. You keep 100% of the sales. That's what the call with Salomé is for, to show you exactly how that looks for your situation. Would this week work? 💪",
+      "verdict": "✅",
+      "why": "Elite explanation when lead is already promoting her own product but getting no sales. Lead's issue = unproven offer, not lack of effort. Elite = replace her offer with the proven FFC resale license. IMPORTANT: Elite does NOT help her sell her own product."
+    },
+    {
+      "id": "shelby-lovelace-1128-2a",
+      "lead": "Shelby Lovelace",
+      "date": "2026-11-28",
+      "node": "2a",
+      "stage": "setting",
+      "leadSaid": "2a isolate → 'Investment. If I had it I'd start now' = belief yes → proof + proposal → 'wouldn't mind but investment needed' → packages line + link → 'this week booked' → Monday/Tuesday? → 'not sure, depends' → B's too-busy soft hold",
+      "setterSent": ["[Soft hold — B's line] → next = day pick + PP card once"],
+      "drafts": [],
+      "final": "Shelby Lovelace: belief confirmed ('if I had it I'd start now'). Proof + proposal sent. Multiple stalls. Dec 4: check-in promised. FU = 'Checking in like I said 🙌 How's next week looking… I have open Mon or Tue.' If stalls again: PP card once (US financing) → wiggle room → day pick → link. Not able → nurture-yellow date 5 Jan.",
+      "verdict": "✅",
+      "why": "Pattern for 2a belief-yes but investment stalling: belief test passes, proof sent, PP card once, assumptive day pick. After 2nd stall = PP card as the final lever before the date line."
+    },
+    {
+      "id": "post-call-rule-1128",
+      "lead": "Tyrome Turner / Wendy",
+      "date": "2026-11-28",
+      "node": "post-call opener rule",
+      "stage": "post-call",
+      "leadSaid": "Salomé said UQ for both",
+      "setterSent": ["Hey [name] 👋 Salomé filled me in on your call, sounds like you liked [their thing] and the only thing holding it right now is [the investment / timing / partner / think]. Is it fair to say that's where you're at?"],
+      "drafts": [],
+      "final": "Hey [name] 👋 Salomé filled me in on your call, sounds like you liked [their thing] and the only thing holding it right now is [the investment / timing / partner / think]. Is it fair to say that's where you're at?",
+      "verdict": "✅",
+      "why": "RULE (B, locked 11-28): POST-CALL leads ALWAYS get the post-call block first, never straight to 🔴. Closer says 'UQ' = Salomé's read. Lead still gets the post-call opener → their words → route from there. 🔴 is the end node, not the first message."
+    },
+    {
+      "id": "shelby-carrasco-1201-remorse",
+      "lead": "Shelby Carrasco",
+      "date": "2026-12-01",
+      "node": "post-purchase remorse",
+      "stage": "post-call",
+      "leadSaid": "Paid $2k with Salomé ~20:50, asked refund 5 min later",
+      "setterSent": [
+        "1) Cost-stack + ROAS message (B verbatim, locked SCRIPT-VERBATIM): no LLC (sole proprietor + free Stripe), 7 Labs hosting waivable, ROAS 2x typical 3x+ outliers, $20/day → $40 sales example, Michael ad reviews 2x/week",
+        "2) Belief test → Michael onboarding call"
+      ],
+      "drafts": [],
+      "final": "POST-PURCHASE '$2k + LLC + fees, too much' block (B verbatim, SCRIPT-VERBATIM 2026-12-01): cost-stack killed (no LLC, sole prop, free Stripe, 7 Labs waivable) + ROAS facts (2x typical, 3x+ outliers, $20→$40 example) + Michael ad reviews + belief test + onboarding call with Michael. Still refund after this → Salomé call-back, never refund policy in chat.",
+      "verdict": "✅",
+      "why": "Remorse/refund immediately post-purchase: kill the false cost stack with facts, give ROAS, then belief test + Michael call. Escalate to Michael for the final refund decision. Never give refund policy in chat."
+    },
+    {
+      "id": "shelby-carrasco-1202-remorse-msg3",
+      "lead": "Shelby Carrasco",
+      "date": "2026-12-02",
+      "node": "remorse msg 3",
+      "stage": "post-call",
+      "leadSaid": "4th refund request + 'spending more than making' + '5k is a lot, first call' + 'husband made me rethink'",
+      "setterSent": ["[Remorse msg 3 — B's final flowy version, forward words only, one ask]", "[Remorse msg 4 on Dec 3 — 3 blocks: breakdown, engine/key, 2f reframe for 'already spoke to partner']"],
+      "drafts": [],
+      "final": "Remorse msg 3 + msg 4 (B final, SCRIPT-VERBATIM 2026-12-02). Both verbatim in SCRIPT-VERBATIM. RULE: 5× refund = Michael decides. Sezzle $1,750, $388 charged, Dec 15 next charge. Tell Michael.",
+      "verdict": "✅",
+      "why": "Remorse escalation: 4 setter pushes max, then Michael decides. At msg 3 = 'forward words only, one ask'. At msg 4 = 3 blocks (breakdown + engine/key Hormozi + 2f reframe if partner objection). After that = stop."
+    },
+    {
+      "id": "nate-maskeri-1203-2f",
+      "lead": "Nathan Maskeri",
+      "date": "2026-12-03",
+      "node": "2f partner",
+      "stage": "setting",
+      "leadSaid": "Fiction publishing biz, runs ads himself, mid-Q1 cash available. 2f asked → partner (male) aligned: 'get new offer profitable first, invest from that profit'",
+      "setterSent": ["Acknowledged, shared one-time DFY benefit (skips testing phase), wished him well, said check in in a few weeks"],
+      "drafts": [],
+      "final": "Partner said no / 'future thing after proving model': acknowledge, share the one-time DFY benefit (skips testing phase), warm close ('check in in a few weeks'). Don't push. Status: Warm, 1️⃣ for Q1. FU = mid-Jan or when he messages back.",
+      "verdict": "✅",
+      "why": "2f partner aligned with 'prove model first' = genuine timing objection, not partner blocking. Right move: acknowledge, light DFY pitch, warm close. Never push when partner gave a rational timeline reason."
+    },
+    {
+      "id": "jeff-mathew-1204-earnings-question",
+      "lead": "Jeff Mathew",
+      "date": "2026-12-04",
+      "node": "belief objection",
+      "stage": "post-call",
+      "leadSaid": "'What's the average earnings per student?' — dressed as comparison, real objection = belief #36 family (Hormozi: worried about being judged by family for spending money on something that might not work)",
+      "setterSent": [
+        "1) 'The averages include people who never launched. What do you want to know: what the people who follow the process do, or what you'd need to see to believe it could work for you?'",
+        "2) B's pace/consistency + autopilot/engine + n54 'seen it work from the other side' paragraph, Nicole folded in"
+      ],
+      "drafts": [
+        {"text": "Labelled it as Hormozi line when it was my own structure", "verdict": "rejected", "note": "MY MISTAKE: I wrote the first line in Hormozi structure but it was NOT in his doc. Must label precisely: 'Hormozi verbatim in that family: #23 recipe/cake, #36 best/worst case only.' Never present my application as his."}
+      ],
+      "final": "Msg 1: 'The averages include people who never launched. What do you want to know: what the people who follow the process do, or what you'd need to see to believe it could work for you?' + Msg 2: B's pace/consistency + autopilot/engine paragraph + Nicole proof.",
+      "verdict": "✅",
+      "why": "'Average earnings' question = belief objection #36 (family/judgment), not data request. Reframe: separate the launcher from non-launcher averages, then ask what belief they need. Followed by proof + engine line."
+    },
+    {
+      "id": "vickie-1204-outcome4",
+      "lead": "Vickie",
+      "date": "2026-12-04",
+      "node": "post-call UQ → outcome 4",
+      "stage": "post-call",
+      "leadSaid": "Post-call Salomé: 'UQ for now, no money, not even $100 deposit. FU Dec 17.'",
+      "setterSent": ["Salomé filled me in… liked the team building everything so the income runs without you… She said you two are picking it back up on Dec 17, is that right?"],
+      "drafts": [
+        {"text": "Block 6 🔴 line (outcome 6, UQ with date)", "verdict": "rejected", "note": "Block 6 outcome 6 = mine from 11-20, B didn't recognise it. For UQ leads WITH a confirmed date → outcome-4 opener, not block 6. No money talk."}
+      ],
+      "final": "Salomé filled me in… liked the team building everything so the income runs without you… She said you two are picking it back up on Dec 17, is that right?",
+      "verdict": "✅",
+      "why": "Post-call UQ with a confirmed date = outcome-4 opener (their thing + confirm the date). NOT outcome 6. No PP, no money talk. Only after they confirm the date do you move to block 6 PP question."
+    },
+    {
+      "id": "sumedha-ekanayake-1204-support-branch",
+      "lead": "Sumedha Ekanayake",
+      "date": "2026-12-04",
+      "node": "Step 3 tried-before → support branch",
+      "stage": "setting",
+      "leadSaid": "Left 9-5, 55, wants home/own pace. Forex before, lost money on courses. 'What was missing?' → Support (doing it alone, fell apart)",
+      "setterSent": ["[Burned ack: 'doing it alone… fell apart'] + proof bridge ('work from home at your own pace, not the rat race') + Proof automation"],
+      "drafts": [],
+      "final": "Burned ack → support branch ('doing it alone… fell apart') → skipped gate/proposal (form says can invest + booked already) → proof bridge using THEIR exact why-now ('work from home at your own pace, not the rat race') + Proof automation.",
+      "verdict": "✅",
+      "why": "Support branch: 'doing it alone is where it fell apart' → move straight to proof with their why-now embedded in the bridge. If form confirms she can invest + already booked → skip the gate question. Proof bridge must use their exact words."
+    },
+    {
+      "id": "kerri-blakestone-1204-info-branch",
+      "lead": "Kerri Ann Blakestone",
+      "date": "2026-12-04",
+      "node": "Step 3 tried-before → info/roadmap branch",
+      "stage": "setting",
+      "leadSaid": "'Yes I did' (invested before) → '2 yrs posting + going live, views, no sales, stopped' = info/roadmap branch",
+      "setterSent": ["'And did they actually pay off for you or was something missing those times?' → [her answer: 2 yrs posting, no sales] → 'you had the drive, just not the roadmap and guidance' → booked → proof bridge ('financial freedom') + Proof"],
+      "drafts": [],
+      "final": "'You had the drive, just not the roadmap and guidance.' → skipped setup Q (already booked) → proof bridge ('financial freedom' = their thing) + Proof automation.",
+      "verdict": "✅",
+      "why": "Info/roadmap branch: when they had effort but no results = 'you had the drive, just not the roadmap and guidance.' Always use their exact why-now in the proof bridge. 2 yrs posting no sales = info gap, not support gap."
+    },
+    {
+      "id": "ivory-covington-1204-green",
+      "lead": "Ivory Covington",
+      "date": "2026-12-04",
+      "node": "green gate",
+      "stage": "setting",
+      "leadSaid": "Mom medical care, needs income asap. Full-time, invested before. Gate → 'If the numbers make sense I am open to investing right now'",
+      "setterSent": ["[🟢 Msg 1 filled: 'more income coming in asap so you can be there for your mom'] + Proof + Msg 2 (grab a spot)"],
+      "drafts": [],
+      "final": "🟢 Msg 1: 'more income coming in asap so you can be there for your mom' → Proof → Msg 2 + call ask. 'If the numbers make sense I am open to investing right now' = clear green gate.",
+      "verdict": "✅",
+      "why": "'If the numbers make sense I am open to investing right now' = unambiguous 🟢. Msg 1 must use their exact thing (mom medical care, needs income asap). Never 'waking up whenever you want' — use their actual words."
+    },
+    {
+      "id": "william-seagrave-1204-trust",
+      "lead": "Michael Seagrave",
+      "date": "2026-12-04",
+      "node": "trust/overwhelm",
+      "stage": "setting",
+      "leadSaid": "'Support was the big factor + upsell doors… frustrated… in a position to invest but NOT now, plenty to do'",
+      "setterSent": ["[B's: add-ons line + plain 3-charge breakdown + 'support is what I'm here for' + 'video 3, what's standing out?']"],
+      "drafts": [
+        {"text": "[Isolate 'plenty to do or not sure it'd work?'] sent in same message", "verdict": "rejected", "note": "Isolate is the NEXT message, not this one. Hormozi: stop selling, clear confusion, take offer off table, let him reopen."}
+      ],
+      "final": "Add-ons line + plain 3-charge breakdown + 'support is what I'm here for' + 'video 3, what's standing out?'. Isolate = NEXT message, not this one. RULE: when overwhelm/confusion is the issue — stop selling, clear the confusion, take the offer off the table, let them reopen.",
+      "verdict": "✅",
+      "why": "Trust + overwhelm: Hormozi 'stop selling, clear confusion, take offer off table, let him reopen.' Don't stack the isolate in the same message as the breakdown. Build trust first, then one question at the end."
+    },
+    {
+      "id": "freddie-m-1204-price-demand",
+      "lead": "Freddie M",
+      "date": "2026-12-04",
+      "node": "price demand",
+      "stage": "setting",
+      "leadSaid": "'What is the price? I'm not going to schedule a call without knowing what it costs'",
+      "setterSent": ["We have different types of packages so it really comes down to what would be the absolute best fit for you, and that's exactly what Salomé goes through with you on the call", "[Then belief test: 'if the investment wasn't a factor at all, would you actually want to do this?']"],
+      "drafts": [],
+      "final": "Packages line + belief test: 'if the investment wasn't a factor at all, would you actually want to do this?' Yes → day pick. Maybe → 'what would need to be true'. Number again (3rd ask) → B's rule (undecided — she needs to pick the range policy).",
+      "verdict": "✅",
+      "why": "Price demand before booking: packages line (redirects to call) + belief test (bypasses price to get to the real block). Still no number in chat. Flags: no-number-ever lost Kehau (Nov 17). B needs to decide the 3rd-ask range policy."
+    },
+    {
+      "id": "louise-kapitene-1204-threats",
+      "lead": "Louise Kapitene",
+      "date": "2026-12-04",
+      "node": "complaint/threat",
+      "stage": "setting",
+      "leadSaid": "'What did I pay for?… scam… bank… company house… don't put your life at risk… let's see if your life will remain the same' = THREATS",
+      "setterSent": ["[Paul resent access, calm, no apology: 'start with video 1']"],
+      "drafts": [],
+      "final": "THREATS: calm reply → support only ('start with video 1'). More threats → one line ('access is yours, support@ for payment questions') then silence. No FU to sell, ever. Tell Michael: threats in writing, screenshot, access timestamp = evidence vs chargeback.",
+      "verdict": "✅",
+      "why": "RULE (locked 1204): 'guide me through now' / 'where's what I paid for' = answer the support need FIRST (access + video 1), gate only after. Gate on a confused Very-Tight lead reads as bait-and-switch. Threats = escalate to Michael immediately."
+    },
+    {
+      "id": "kelli-talmage-1202-no-red-off-note",
+      "lead": "Kelli Talmage",
+      "date": "2026-12-02",
+      "node": "post-call opener",
+      "stage": "post-call",
+      "leadSaid": "Post-call Mon: Salomé's note 'UQ, paycheck to paycheck, PP not doable, needs ad money'",
+      "setterSent": ["[Post-call opener: 'Salomé filled me in… liked the setup + the idea of having the team build everything for you so it doesn't eat into your time, and that the only thing holding you back right now is the investment. Is it fair to say that's where you're at?']"],
+      "drafts": [
+        {"text": "Sent straight to 🔴 based on Salomé's note", "verdict": "rejected", "note": "WRONG. Never close/🔴 a lead off the closer's note. Always continue the chat, get the lead's own words on the call, route from there. B locked this rule 10:52 Dec 2."}
+      ],
+      "final": "🔒 B RULE (Dec 2): never close/🔴 a lead off the closer's note. Always continue the chat, get the lead's own words, route from there. Post-call opener first → their words → PP explored? → 🔴 only after their own confirmation.",
+      "verdict": "❌",
+      "why": "Critical error. Salomé saying 'UQ, no money' doesn't end the setter conversation. The lead needs to give YOU their own words post-call before you route to 🔴. The closer's note is Salomé's read, not the lead's final answer."
+    },
+    {
+      "id": "2f-partner-line-1202",
+      "lead": "Script — 2f partner",
+      "date": "2026-12-02",
+      "node": "2f",
+      "stage": "script",
+      "leadSaid": "Any 'need to check with partner' response",
+      "setterSent": ["Just curious: if you spoke to them today, is there anything you'd still want cleared up yourself?"],
+      "drafts": [
+        {"text": "…or do you still have doubts yourself?", "verdict": "rejected", "note": "B rule: never say 'doubts'. It plants doubt. Swapped to 'get cleared up'."}
+      ],
+      "final": "Just curious: if you spoke to them today, is there anything you'd still want cleared up yourself?",
+      "verdict": "✅",
+      "why": "2f partner line (B final, Dec 2). 'Doubts' word BANNED — plants doubt. 'Get cleared up' is clean. The question does two things: surfaces their own hesitation + arms them for the partner conversation."
+    },
+    {
+      "id": "deposit-fu-line-1202",
+      "lead": "Script — deposit FU",
+      "date": "2026-12-02",
+      "node": "deposit FU",
+      "stage": "script",
+      "leadSaid": "Sent deposit-link 'want me to hold the rate?' — no reply",
+      "setterSent": ["want me to send the deposit link over so you've got your spot locked at today's rate and you start after the new year?"],
+      "drafts": [
+        {"text": "Any FU with options or multiple questions", "verdict": "rejected", "note": "B rule: deposit FU = one ask, no options"}
+      ],
+      "final": "want me to send the deposit link over so you've got your spot locked at today's rate and you start after the new year?",
+      "verdict": "✅",
+      "why": "Deposit FU: one ask, no options. Command style. Locks urgency (today's rate) + removes pressure (start after new year)."
+    },
+    {
+      "id": "new-year-deposit-line-1130",
+      "lead": "Haylee / Script",
+      "date": "2026-11-30",
+      "node": "new-year price rise",
+      "stage": "post-call",
+      "leadSaid": "Post-call: 'touch base in new year', bills backlog",
+      "setterSent": ["[B's locked new-year price rise + $100 deposit line — verbatim in SCRIPT-VERBATIM section 'NEW-YEAR PRICE RISE + $100 DEPOSIT LINE']"],
+      "drafts": [
+        {"text": "'bills first… says a lot'", "verdict": "rejected", "note": "Not nice enough"},
+        {"text": "'that's not nothing'", "verdict": "rejected", "note": "Not nice enough — B rejected both as cold"}
+      ],
+      "final": "[B's locked new-year price rise + $100 deposit line — verbatim in SCRIPT-VERBATIM section 'NEW-YEAR PRICE RISE + $100 DEPOSIT LINE']. Warm, encouraging opener first, then the deposit mechanic.",
+      "verdict": "✅",
+      "why": "New-year hold pattern: warm/encouraging opener (not 'bills first') + deposit mechanic ($100 locks today's rate, price rising in new year). The opener tone matters — it's the reason they read the offer."
+    },
+    {
+      "id": "step3-info-roadmap-line",
+      "lead": "Script — Step 3 info branch",
+      "date": "2026-11-15",
+      "node": "Step 3",
+      "stage": "script",
+      "leadSaid": "Tried before → 'What was missing?' → 'Info / didn't know what to do'",
+      "setterSent": ["Got it, so you had the drive, just not the roadmap and guidance. So what's the setup right now? Working full-time, running something of your own, or in between?"],
+      "drafts": [],
+      "final": "Got it, so you had the drive, just not the roadmap and guidance. So what's the setup right now? Working full-time, running something of your own, or in between?",
+      "verdict": "✅",
+      "why": "Info branch ack (B approved 15:49 Nov 20). Clean, Hormozi-sourced. Must be in one message with the setup Q. 'roadmap and guidance' are the exact words — don't paraphrase."
+    },
+    {
+      "id": "step3-support-branch-line",
+      "lead": "Script — Step 3 support branch",
+      "date": "2026-11-27",
+      "node": "Step 3",
+      "stage": "script",
+      "leadSaid": "Tried before → 'What was missing?' → 'Support / doing it alone / didn't follow through'",
+      "setterSent": ["Yeah that makes sense — you had the drive, just not the roadmap or anyone in your corner. That's exactly the person this works best for."],
+      "drafts": [
+        {"text": "[their word: overwhelming]", "verdict": "rejected", "note": "'[their word]' is a PLACEHOLDER. Only fill in with a word the lead actually used. If they didn't say 'overwhelming', drop it. If lead said both (drive + figuring out alone), use the combined line."},
+        {"text": "Combined line: 'you've already put in the effort, it just didn't pay off because you were doing it completely alone, with no roadmap or guidance. That's actually the exact person this works best for.'", "verdict": "approved", "note": "B's preferred natural version for 'figuring it out alone' = support bucket, not info bucket"}
+      ],
+      "final": "Yeah that makes sense — you had the drive, just not the roadmap or anyone in your corner. That's exactly the person this works best for.",
+      "verdict": "✅",
+      "why": "Support branch: 'figuring it out alone' = support, not info. If they gave both (drive + doing it alone), use the combined line. If ambiguous = ask the question. Only fill [their word] with a word they actually said."
+    },
+    {
+      "id": "2a-marlene-too-expensive-locked",
+      "lead": "Script — 2a side case",
+      "date": "2026-11-21",
+      "node": "2a side case",
+      "stage": "script",
+      "leadSaid": "'Too expensive' said before lead has heard any price",
+      "setterSent": ["I hear you! One quick thing though, since we haven't actually gone over any numbers yet, what are you comparing it to?"],
+      "drafts": [],
+      "final": "Version A (yes question NOT asked yet): 'I hear you! One quick thing though, since we haven't actually gone over any numbers yet, what are you comparing it to?' → wait → then yes question → investment → Step 3 / doubt → 2c",
+      "verdict": "✅",
+      "why": "Side case: 'too expensive' before any price was shared. Never defend price against a comparison the lead invented. Ask 'what are you comparing it to?' — resets their frame. Then run the belief test."
+    },
+    {
+      "id": "post-call-pp-line-locked",
+      "lead": "Script — post-call PP line",
+      "date": "2026-11-21",
+      "node": "post-call PP",
+      "stage": "script",
+      "leadSaid": "Post-call: closer said no money. Lead says 'not yet' to 'did you explore payment plans?' Non-US lead.",
+      "setterSent": ["[B's locked post-call PP line — SCRIPT-VERBATIM 2026-11-21 14:03]"],
+      "drafts": [],
+      "final": "B's locked post-call PP line (SCRIPT-VERBATIM 2026-11-21 14:03). Non-US lead: internal 4×$500 split. Trigger: closer said 'no money' but lead says 'not yet' to the PP question. This line = standard next step, not optional.",
+      "verdict": "✅",
+      "why": "Post-call PP line: use when closer said no money but lead hasn't been asked about PP by the setter yet. Non-US = internal 4×$500 (Sezzle/Zip/PayPal = US only). Always ask PP before 🔴."
+    },
+    {
+      "id": "2b-locked-block",
+      "lead": "Script — 2b price no income",
+      "date": "2026-11-20",
+      "node": "2b",
+      "stage": "script",
+      "leadSaid": "Trigger: lead has no income (laid off, no job, maternity leave, disability, benefits) + investment objection",
+      "setterSent": ["[2b block — 3 messages, verbatim in SCRIPT-VERBATIM (2026-11-20 16:12)]"],
+      "drafts": [],
+      "final": "2b block (B approved 16:08 Nov 20). 3 messages max, no number, no PP in messages. PP card removed. Structure: belief test → value question → one ask. 🔴 only after all 3 messages sent.",
+      "verdict": "✅",
+      "why": "2b = price + no income. 3 messages, no number, no PP. The PP card lives in self-booked ❌ gate only. After 2b Msg 3 = 🔴 if still no. Never jump to 🔴 on the first money no from a no-income lead."
+    },
+    {
+      "id": "eu-pp-line-vivian",
+      "lead": "Script — pre-call PP, EU credit refusal",
+      "date": "2026-11-25",
+      "node": "pre-call PP",
+      "stage": "booking",
+      "leadSaid": "Self-booked EU lead, refuses PP on credit grounds. Very Tight on Cash, bad credit, benefits+debt.",
+      "setterSent": ["[B's locked pre-call PP line — SCRIPT-VERBATIM 2026-11-25 23:59]"],
+      "drafts": [],
+      "final": "PRE-CALL PP LINE, SELF-BOOKED EU CREDIT REFUSAL (B FINAL, SCRIPT-VERBATIM 23:59 Nov 25). Key differences from post-call line: 'only thing in the way' (not 'problem'), 'our head coach' (not Salomé by name), ends 'of course after everything makes sense for you on the call'.",
+      "verdict": "✅",
+      "why": "EU lead who refuses PP on credit grounds + self-booked: state the internal split OPENLY ('Salomé can split the $2k into 4 payments of $500 a month, that's the normal plan, nothing to apply for'). Rule change Nov 25: for EU leads, state the number openly. Keep-call vs free-slot ask. No → 🔴 + late Feb date."
+    },
+    {
+      "id": "red-line-locked",
+      "lead": "Script — 🔴 RED line",
+      "date": "2026-11-28",
+      "node": "🔴",
+      "stage": "script",
+      "leadSaid": "Money no (2nd money no, or after all handlers exhausted)",
+      "setterSent": ["No worries, I understand 🙏 Then the right move for you right now is the challenge, not Elite. You've got the training and the products, you can get your first sales with that on your own, and I'm here to answer any questions you have along the way. When you're in a better position to go full force, reach back and we'll set up the call then. I'll check in with you on [date] 🙌"],
+      "drafts": [],
+      "final": "No worries, I understand 🙏 Then the right move for you right now is the challenge, not Elite. You've got the training and the products, you can get your first sales with that on your own, and I'm here to answer any questions you have along the way. When you're in a better position to go full force, reach back and we'll set up the call then. I'll check in with you on [date] 🙌",
+      "verdict": "✅",
+      "why": "RED line (money stop only). Rule: second money no anywhere = 🔴. Never a third push. DATE bubble = non-money stops only. 'Right move is the challenge, not Elite' = Hormozi takeaway. 'Reach back' = keeps door open."
+    },
+    {
+      "id": "date-line-locked",
+      "lead": "Script — DATE line",
+      "date": "2026-11-28",
+      "node": "DATE",
+      "stage": "script",
+      "leadSaid": "Non-money stop (time, partner said no, doubt, 'not now')",
+      "setterSent": ["Fair enough. Keep going with the challenge and get the first products up, I'll check in with you on [date] and see how it's going 🙌"],
+      "drafts": [],
+      "final": "Fair enough. Keep going with the challenge and get the first products up, I'll check in with you on [date] and see how it's going 🙌",
+      "verdict": "✅",
+      "why": "DATE line (non-money stops). Two stop messages only: RED (money) vs DATE (everything else). Never a third push on either. DATE keeps them in the challenge + sets a specific date."
+    }
+  ]
+}

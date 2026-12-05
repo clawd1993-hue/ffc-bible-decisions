@@ -5,8 +5,8 @@ const PORT = process.env.PORT || 8790, ACCESS_KEY = process.env.ACCESS_KEY || 'd
 const GH_REPO = process.env.GH_REPO || 'clawd1993-hue/ffc-bible-data', GH_BRANCH = process.env.GH_BRANCH || 'main';
 const DATA = path.join(__dirname, 'data'), INDEX = path.join(__dirname, 'public', 'index.html');
 const log = (...a) => console.log(new Date().toISOString(), ...a);
-const FILES = { items: 'data/items.json', answers: 'data/answers.json', examples: 'data/examples.json', edits: 'data/example-edits.json' };
-const EMPTY = { items: '{"items":[]}', answers: '{"updated":null,"answers":{}}', examples: '{"examples":[]}', edits: '{"updated":null,"edits":{}}' };
+const FILES = { items: 'data/items.json', answers: 'data/answers.json', examples: 'data/examples.json', edits: 'data/example-edits.json', bible: 'data/FFC-SETTER-BIBLE.md' };
+const EMPTY = { items: '{"items":[]}', answers: '{"updated":null,"answers":{}}', examples: '{"examples":[]}', edits: '{"updated":null,"edits":{}}', bible: '# FFC Setter Bible\n\nNot published yet.' };
 
 function gh(method, p, body) {
   return new Promise((resolve) => {
@@ -60,6 +60,8 @@ http.createServer(async (req, res) => {
     if (!authed(req, url)) { if (url.pathname.startsWith('/api/')) return send(res, 401, { error: 'unauthorized' }); return send(res, 401, '<div style="font-family:system-ui;padding:2em;max-width:420px"><h2>FFC Bible</h2><p>Private. Open the link Leila sent you (it contains the key).</p></div>', 'text/html'); }
     if (url.pathname === '/' || url.pathname === '/index.html') return send(res, 200, fs.readFileSync(INDEX, 'utf8'), 'text/html; charset=utf-8');
     const fresh = url.searchParams.has('fresh');
+    if (url.pathname === '/bible') return send(res, 200, fs.readFileSync(path.join(__dirname, 'public', 'bible.html'), 'utf8'), 'text/html; charset=utf-8');
+    if (url.pathname === '/api/bible') return send(res, 200, (await load('bible', fresh, 60000)).txt, 'text/markdown; charset=utf-8');
     if (url.pathname === '/api/items') return send(res, 200, (await load('items', fresh, 60000)).txt);
     if (url.pathname === '/api/examples') return send(res, 200, (await load('examples', fresh, 60000)).txt);
     if (url.pathname === '/api/answers' && req.method === 'GET') { const a = await load('answers', fresh); return send(res, 200, a.txt); }
