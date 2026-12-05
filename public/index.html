@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>FFC Bible — Decisions</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#111;--mut:#6b7280;--line:#e5e7eb;--b:#f59e0b;--m:#ef4444;--p:#eab308;--ok:#16a34a;--acc:#111827;--warn:#fee2e2}
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 -apple-system,system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:90px}
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:10px 14px}
+h1{font-size:17px;margin:0 0 6px}.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ok);width:0;transition:width .3s}
+.sub{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mut);margin-top:6px;gap:8px;flex-wrap:wrap}
+.who select{font:inherit;padding:4px 6px;border:1px solid var(--line);border-radius:6px;background:#fff}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;-webkit-overflow-scrolling:touch}.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;white-space:nowrap}.chip.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+input.search{width:100%;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:8px;margin-top:8px}
+main{padding:10px 10px 0;max-width:760px;margin:0 auto}
+section.sec{margin:14px 0}.sech{display:flex;align-items:center;justify-content:space-between;cursor:pointer;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:10px;font-weight:600}
+.sech small{color:var(--mut);font-weight:400}.sec.closed .items{display:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}.card.done{border-left:4px solid var(--ok)}.card.unsure{border-left:4px solid #8b5cf6}
+.hd{display:flex;gap:8px;align-items:flex-start}.code{font:600 12px/1 ui-monospace,Menlo,monospace;background:#f3f4f6;border-radius:6px;padding:5px 7px;white-space:nowrap}
+.st{font-size:12px;border-radius:6px;padding:4px 7px;white-space:nowrap;font-weight:600}.st.B{background:#fff7ed;color:#b45309}.st.M{background:#fef2f2;color:#b91c1c}.st.L{background:#fefce8;color:#a16207}.st.rb{background:var(--warn);color:#991b1b}
+.title{font-weight:600;margin:6px 0 4px;font-size:15px}
+.ctx{white-space:pre-wrap;word-wrap:break-word;font-size:14px;color:#374151;background:#fafafa;border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:8px 0}
+.ex{font-size:13px;color:var(--mut);margin:6px 0;white-space:pre-wrap}
+.prompt{font-weight:600;font-size:14px;margin:10px 0 6px}
+.opt{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;cursor:pointer;font-size:15px}.opt.on{border-color:var(--ok);background:#f0fdf4}.opt input{margin-top:3px;flex:0 0 auto}
+textarea{width:100%;font:inherit;font-size:15px;padding:9px 10px;border:1px solid var(--line);border-radius:8px;min-height:44px;resize:vertical;background:#fff}textarea:focus{outline:2px solid #93c5fd;border-color:#93c5fd}
+label.fl{display:block;font-size:13px;color:var(--mut);margin:8px 0 3px}
+.sub1{border-top:1px dashed var(--line);margin-top:10px;padding-top:8px}.sub1 .sl{font-weight:600;font-size:14px;margin-bottom:4px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}.tb{font-size:13px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 11px;cursor:pointer}.tb.on{background:#ede9fe;border-color:#8b5cf6;color:#5b21b6}
+.xref a{color:#2563eb;text-decoration:none;font-size:13px;margin-right:8px}
+.leila{background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;padding:8px 10px;font-size:14px;margin-top:8px}.leila b{color:#1d4ed8}
+.meta{font-size:12px;color:var(--mut);margin-top:8px}
+footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center;justify-content:space-between;z-index:6}
+.save{font:600 15px system-ui;background:var(--acc);color:#fff;border:0;border-radius:10px;padding:12px 18px;cursor:pointer}.save:disabled{opacity:.5}
+.status{font-size:13px;color:var(--mut)}.status.err{color:#b91c1c;font-weight:600}.status.dirty{color:#b45309}
+.empty{text-align:center;color:var(--mut);padding:30px 10px}
+</style></head><body>
+<header>
+ <h1>FFC Setter Bible — Decisions</h1>
+ <div class="bar"><i id="bar"></i></div>
+ <div class="sub"><span id="prog">loading…</span><span class="who">I am <select id="who"><option>B</option><option>Michael</option></select></span></div>
+ <div class="chips" id="chips"></div>
+ <input class="search" id="q" placeholder="Search items, codes, words…">
+</header>
+<main id="main"><div class="empty">Loading…</div></main>
+<footer><span class="status" id="status">—</span><button class="save" id="save">Save</button></footer>
+<script>
+const $=s=>document.querySelector(s);const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let ITEMS=[],ANS={},dirty={},filter='todo',q='',saving=false,timer=null;
+const who=$('#who');who.value=localStorage.getItem('who')||'B';who.onchange=()=>localStorage.setItem('who',who.value);
+const FILTERS=[['todo','To do'],['all','All'],['done','Done'],['unsure','Unsure'],['B','B'],['Michael','Michael'],['patch','Doc patches'],['rb','Rule-breaks']];
+function get(id){return ANS[id]||{};}
+function isDone(it,a){if(a.unsure)return true;if(it.kind==='info')return !!a.seen;if(it.kind==='multi'){return (it.sub||[]).every(s=>subDone(s,(a.sub||{})[s.id]||{}))}return subDone(it,a);}
+function subDone(it,a){if(it.kind==='text')return Object.values(a.fields||{}).some(v=>v&&v.trim());if(it.kind==='pick'||it.kind==='confirm'){if(!a.v)return false;if(a.v==='OTHER')return !!(a.other&&a.other.trim());return true}return false;}
+function matches(it){const a=get(it.id);const d=isDone(it,a);
+ if(filter==='todo'&&d)return false;if(filter==='done'&&!d)return false;if(filter==='unsure'&&!a.unsure)return false;
+ if(filter==='B'&&it.owner!=='B')return false;if(filter==='Michael'&&it.owner!=='Michael')return false;if(filter==='patch'&&it.status!=='🟡')return false;if(filter==='rb'&&!it.ruleBreak)return false;
+ if(q){const h=(it.id+' '+it.title+' '+it.context+' '+(it.options||[]).join(' ')+' '+(it.section||'')).toLowerCase();if(!h.includes(q))return false}return true;}
+function optHTML(name,opts,a,allowOther,other){let h='';for(const o of opts||[]){const on=a.v===o;h+=`<label class="opt ${on?'on':''}"><input type="radio" name="${esc(name)}" value="${esc(o)}" ${on?'checked':''}><span>${esc(o)}</span></label>`}
+ if(allowOther){const on=a.v==='OTHER';h+=`<label class="opt ${on?'on':''}"><input type="radio" name="${esc(name)}" value="OTHER" ${on?'checked':''}><span>${other||'My own line / other'}</span></label>`;h+=`<textarea data-role="other" placeholder="Type it here…" style="${on?'':'display:none'}">${esc(a.other||'')}</textarea>`}return h;}
+function fieldsHTML(fields,a){return (fields||[]).map((f,i)=>`<label class="fl">${esc(f.label||'Answer')}</label><textarea data-role="field" data-f="${esc(f.label||('f'+i))}" placeholder="${esc(f.placeholder||'Type here…')}">${esc((a.fields||{})[f.label||('f'+i)]||'')}</textarea>`).join('');}
+function render(){const main=$('#main');const secs=[];const bySec={};for(const it of ITEMS){(bySec[it.section]=bySec[it.section]||[]).push(it);if(!secs.includes(it.section))secs.push(it.section)}
+ let html='',shown=0;for(const s of secs){const list=bySec[s];const vis=list.filter(matches);if(!vis.length)continue;shown+=vis.length;const done=list.filter(it=>isDone(it,get(it.id))).length;
+  html+=`<section class="sec ${collapsed[s]?'closed':''}" data-sec="${esc(s)}"><div class="sech"><span>${esc(s)}</span><small>${done}/${list.length} done · ${vis.length} shown</small></div><div class="items">`;
+  for(const it of vis)html+=card(it);html+='</div></section>'}
+ main.innerHTML=html||'<div class="empty">Nothing here. Change the filter above.</div>';
+ const total=ITEMS.length,done=ITEMS.filter(it=>isDone(it,get(it.id))).length;$('#bar').style.width=(100*done/Math.max(1,total))+'%';$('#prog').textContent=`${done}/${total} answered · ${ITEMS.filter(it=>get(it.id).unsure).length} unsure`;}
+const collapsed={};
+function card(it){const a=get(it.id);const d=isDone(it,a);const own=it.owner==='Michael'?'M':it.status==='🟡'?'L':'B';const ownT=it.owner==='Michael'?'🔴 Michael':it.status==='🟡'?'🟡 Confirm, Leila patches':'🟠 B decides';
+ let body='';
+ if(it.kind==='info'){body=`<label class="opt ${a.seen?'on':''}"><input type="checkbox" data-role="seen" ${a.seen?'checked':''}><span>Seen — handled at ${(it.crossRef||[]).join(', ')||it.duplicateOf||'the linked item'}</span></label>`}
+ else if(it.kind==='multi'){body=(it.sub||[]).map(s=>{const sa=(a.sub||{})[s.id]||{};return `<div class="sub1" data-sub="${esc(s.id)}"><div class="sl">${esc(s.label)}</div>${s.kind==='text'?fieldsHTML(s.fields||[{label:'Answer'}],sa):optHTML(it.id+'/'+s.id,s.options,sa,s.allowOther!==false,s.kind==='confirm'?'Other / with a condition':null)}</div>`}).join('')}
+ else if(it.kind==='text'){body=fieldsHTML(it.fields&&it.fields.length?it.fields:[{label:'Answer'}],a)}
+ else{body=optHTML(it.id,it.options,a,it.allowOther!==false,it.kind==='confirm'?'Yes, but… / other':null);if(it.fields&&it.fields.length)body+=fieldsHTML(it.fields,a)}
+ return `<article class="card ${d?'done':''} ${a.unsure?'unsure':''}" data-id="${esc(it.id)}">
+  <div class="hd"><span class="code">${esc(it.id)}</span><span class="st ${own}">${ownT}</span>${it.ruleBreak?'<span class="st rb">⚠️ rule-break</span>':''}</div>
+  <div class="title">${esc(it.title)}</div>
+  ${it.context?`<div class="ctx">${esc(it.context)}</div>`:''}
+  ${it.example?`<div class="ex">💡 ${esc(it.example)}</div>`:''}
+  ${it.prompt?`<div class="prompt">▶ ${esc(it.prompt)}</div>`:''}
+  ${body}
+  ${a.leila?`<div class="leila"><b>Leila:</b> ${esc(a.leila)}</div>`:''}
+  <div class="tools"><button class="tb ${a.unsure?'on':''}" data-role="unsure">${a.unsure?'🤔 Marked unsure — ask Leila':'🤔 Unsure / ask Leila'}</button><button class="tb" data-role="notetog">${a.note?'📝 Note added':'📝 Add note'}</button>
+   ${(it.crossRef||[]).length?`<span class="xref">${it.crossRef.map(c=>`<a href="#" data-go="${esc(c)}">↗ ${esc(c)}</a>`).join('')}</span>`:''}</div>
+  <textarea data-role="note" placeholder="Note for Leila / Michael…" style="${a.note?'':'display:none'};margin-top:8px">${esc(a.note||'')}</textarea>
+  ${a.ts?`<div class="meta">Saved ${new Date(a.ts).toLocaleString()} by ${esc(a.who||'')}</div>`:''}
+ </article>`;}
+function setAns(id,patch){ANS[id]={...get(id),...patch};dirty[id]=true;markDirty();schedule();}
+function markDirty(){const n=Object.keys(dirty).length;const s=$('#status');if(n){s.textContent=`${n} unsaved change${n>1?'s':''}…`;s.className='status dirty'}}
+function schedule(){clearTimeout(timer);timer=setTimeout(save,1200);}
+async function save(){const ids=Object.keys(dirty);if(!ids.length||saving)return;saving=true;$('#save').disabled=true;const payload={};for(const id of ids)payload[id]=ANS[id];
+ try{const r=await fetch('/api/answers',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({answers:payload,who:who.value})});const j=await r.json();
+  if(j.ok){for(const id of ids){delete dirty[id];if(ANS[id]){ANS[id].ts=j.updated||new Date().toISOString();ANS[id].who=who.value}}const s=$('#status');s.textContent=`Saved ✓ ${new Date().toLocaleTimeString()}${j.commit?' · '+j.commit:''}`;s.className='status';refreshMeta(ids)}else throw new Error(j.error||'save failed')}
+ catch(e){const s=$('#status');s.textContent='Not saved — '+e.message+' (tap Save to retry)';s.className='status err'}
+ saving=false;$('#save').disabled=false;if(Object.keys(dirty).length)schedule();}
+function refreshMeta(ids){for(const id of ids){const el=document.querySelector(`.card[data-id="${CSS.escape(id)}"]`);if(!el)continue;const it=ITEMS.find(i=>i.id===id);const a=get(id);el.classList.toggle('done',isDone(it,a));el.classList.toggle('unsure',!!a.unsure);let m=el.querySelector('.meta');if(!m){m=document.createElement('div');m.className='meta';el.appendChild(m)}m.textContent=`Saved ${new Date(a.ts).toLocaleString()} by ${a.who||''}`}
+ const total=ITEMS.length,done=ITEMS.filter(it=>isDone(it,get(it.id))).length;$('#bar').style.width=(100*done/Math.max(1,total))+'%';$('#prog').textContent=`${done}/${total} answered · ${ITEMS.filter(it=>get(it.id).unsure).length} unsure`;}
+document.addEventListener('change',e=>{const card=e.target.closest('.card');if(!card)return;const id=card.dataset.id;const sub=e.target.closest('[data-sub]');const role=e.target.dataset.role;
+ const cur=get(id);const target=sub?((cur.sub||{})[sub.dataset.sub]||{}):cur;const patch={};
+ if(e.target.type==='radio'){target.v=e.target.value;const wrap=e.target.closest('[data-sub]')||card;wrap.querySelectorAll('.opt').forEach(o=>o.classList.toggle('on',o.querySelector('input').checked));const ot=wrap.querySelector('textarea[data-role="other"]');if(ot){ot.style.display=e.target.value==='OTHER'?'':'none';if(e.target.value==='OTHER')ot.focus()}}
+ else if(role==='other')target.other=e.target.value;else if(role==='field'){target.fields={...(target.fields||{}),[e.target.dataset.f]:e.target.value}}else if(role==='note')cur.note=e.target.value;else if(role==='seen')cur.seen=e.target.checked;
+ if(sub){cur.sub={...(cur.sub||{}),[sub.dataset.sub]:target}}setAns(id,cur);card.classList.toggle('done',isDone(ITEMS.find(i=>i.id===id),get(id)));});
+document.addEventListener('input',e=>{if(e.target.tagName==='TEXTAREA'){const card=e.target.closest('.card');if(!card)return;markDirtyLite(card.dataset.id)}});
+function markDirtyLite(id){dirty[id]=true;markDirty();schedule();const card=document.querySelector(`.card[data-id="${CSS.escape(id)}"]`);const ev=new Event('change',{bubbles:true});/* commit textarea value on next tick */setTimeout(()=>{const ta=document.activeElement;if(ta&&ta.tagName==='TEXTAREA'&&card.contains(ta))ta.dispatchEvent(ev)},0);}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-role="unsure"]');if(b){const card=b.closest('.card');const id=card.dataset.id;const a=get(id);setAns(id,{unsure:!a.unsure});b.classList.toggle('on',!a.unsure);b.textContent=!a.unsure?'🤔 Marked unsure — ask Leila':'🤔 Unsure / ask Leila';card.classList.toggle('unsure',!a.unsure);return}
+ const n=e.target.closest('[data-role="notetog"]');if(n){const ta=n.closest('.card').querySelector('textarea[data-role="note"]');ta.style.display=ta.style.display==='none'?'':'none';if(ta.style.display!=='none')ta.focus();return}
+ const g=e.target.closest('[data-go]');if(g){e.preventDefault();filter='all';q='';$('#q').value='';renderChips();render();const el=document.querySelector(`.card[data-id="${CSS.escape(g.dataset.go)}"]`);if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.style.outline='2px solid #2563eb';setTimeout(()=>el.style.outline='',1500)}return}
+ const h=e.target.closest('.sech');if(h){const s=h.parentElement.dataset.sec;collapsed[s]=!collapsed[s];h.parentElement.classList.toggle('closed',collapsed[s]);return}});
+function renderChips(){$('#chips').innerHTML=FILTERS.map(([k,l])=>`<span class="chip ${filter===k?'on':''}" data-f="${k}">${l}</span>`).join('');$('#chips').querySelectorAll('.chip').forEach(c=>c.onclick=()=>{filter=c.dataset.f;renderChips();render()})}
+$('#q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render()});$('#save').onclick=()=>{clearTimeout(timer);save()};
+window.addEventListener('beforeunload',e=>{if(Object.keys(dirty).length){e.preventDefault();e.returnValue=''}});
+(async()=>{try{const [i,a]=await Promise.all([fetch('/api/items').then(r=>r.json()),fetch('/api/answers').then(r=>r.json())]);ITEMS=i.items||i;ANS=a.answers||{};renderChips();render();$('#status').textContent=a.updated?`Last saved ${new Date(a.updated).toLocaleString()}`:'Nothing saved yet'}catch(e){$('#main').innerHTML='<div class="empty">Failed to load: '+esc(e.message)+'</div>'}})();
+</script></body></html>
