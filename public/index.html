@@ -33,14 +33,31 @@ footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px sol
 .save{font:600 15px system-ui;background:var(--acc);color:#fff;border:0;border-radius:10px;padding:12px 18px;cursor:pointer}.save:disabled{opacity:.5}
 .status{font-size:13px;color:var(--mut)}.status.err{color:#b91c1c;font-weight:600}.status.dirty{color:#b45309}
 .empty{text-align:center;color:var(--mut);padding:30px 10px}
+
+.tabs{display:flex;gap:6px;margin-bottom:6px}.tab{flex:1;text-align:center;padding:8px;border:1px solid var(--line);border-radius:8px;font-weight:600;cursor:pointer;background:#fff}.tab.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.ex-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}.ex-card.edited{border-left:4px solid #2563eb}.ex-card.flag{border-left:4px solid #ef4444}
+.ex-hd{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:6px}.ex-lead{font-weight:700;font-size:15px}.ex-date{color:var(--mut);font-size:12px}
+.pill{font-size:11px;border-radius:999px;padding:3px 8px;background:#f3f4f6;color:#374151;font-weight:600}.pill.node{background:#e0e7ff;color:#3730a3}.pill.v✅{background:#dcfce7;color:#166534}.pill.v⚠️{background:#fef3c7;color:#92400e}.pill.v❌{background:#fee2e2;color:#991b1b}
+.bub{white-space:pre-wrap;word-wrap:break-word;border-radius:10px;padding:8px 11px;margin:6px 0;font-size:14px}.bub.lead{background:#f3f4f6;color:#111;margin-right:14%}.bub.sent{background:#fff7ed;border:1px solid #fed7aa;margin-left:14%}.bub.final{background:#f0fdf4;border:1px solid #bbf7d0;margin-left:14%}.bub.draft{background:#fafafa;border:1px dashed var(--line);margin-left:14%;color:#6b7280;font-size:13px}
+.lbl{font-size:11px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.03em;margin-top:8px}.why{font-size:13px;color:#374151;margin-top:6px}.why b{color:#111}
+.ex-edit{display:none;margin-top:8px;border-top:1px dashed var(--line);padding-top:8px}.ex-card.open .ex-edit{display:block}
+.vrow{display:flex;gap:6px;margin:6px 0}.vb{flex:1;text-align:center;border:1px solid var(--line);border-radius:8px;padding:7px;cursor:pointer;font-size:15px}.vb.on{background:#111;color:#fff}
+.src{font-size:11px;color:#9ca3af;margin-top:6px;font-family:ui-monospace,Menlo,monospace}
+.row2{display:flex;gap:6px;margin-top:8px}.row2 select{flex:1;font:inherit;font-size:13px;padding:7px;border:1px solid var(--line);border-radius:8px;background:#fff}
 </style></head><body>
 <header>
- <h1>FFC Setter Bible — Decisions</h1>
+ <div class="tabs"><span class="tab on" data-tab="dec">Decisions</span><span class="tab" data-tab="ex">Examples <small id="exn"></small></span></div>
+ <h1 id="h1">FFC Setter Bible — Decisions</h1>
  <div class="bar"><i id="bar"></i></div>
  <div class="sub"><span id="prog">loading…</span><span class="who">I am <select id="who"><option>B</option><option>Michael</option></select></span></div>
  <div class="chips" id="chips"></div>
  <input class="search" id="q" placeholder="Search items, codes, words…">
 </header>
+<div id="exfilters" style="display:none;padding:0 14px 8px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:4">
+ <div class="row2"><select id="fNode"><option value="">All nodes</option></select><select id="fStage"><option value="">All stages</option></select><select id="fVerdict"><option value="">Any verdict</option><option>✅</option><option>⚠️</option><option>❌</option><option value="—">no verdict</option></select></div>
+ <div class="row2"><select id="fLead"><option value="">All leads</option></select><select id="fState"><option value="">All cards</option><option value="edited">I corrected</option><option value="flag">I flagged</option><option value="nofinal">No final line yet</option></select></div>
+ <input class="search" id="exq" placeholder="Search leads, lines, words…">
+</div>
 <main id="main"><div class="empty">Loading…</div></main>
 <footer><span class="status" id="status">—</span><button class="save" id="save">Save</button></footer>
 <script>
@@ -108,5 +125,54 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-role="unsu
 function renderChips(){$('#chips').innerHTML=FILTERS.map(([k,l])=>`<span class="chip ${filter===k?'on':''}" data-f="${k}">${l}</span>`).join('');$('#chips').querySelectorAll('.chip').forEach(c=>c.onclick=()=>{filter=c.dataset.f;renderChips();render()})}
 $('#q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render()});$('#save').onclick=()=>{clearTimeout(timer);save()};
 window.addEventListener('beforeunload',e=>{if(Object.keys(dirty).length){e.preventDefault();e.returnValue=''}});
-(async()=>{try{const [i,a]=await Promise.all([fetch('/api/items').then(r=>r.json()),fetch('/api/answers').then(r=>r.json())]);ITEMS=i.items||i;ANS=a.answers||{};renderChips();render();$('#status').textContent=a.updated?`Last saved ${new Date(a.updated).toLocaleString()}`:'Nothing saved yet'}catch(e){$('#main').innerHTML='<div class="empty">Failed to load: '+esc(e.message)+'</div>'}})();
+// ===== EXAMPLES TAB =====
+let EX=[],EDITS={},exDirty={},exTimer=null,TAB=location.hash==='#ex'?'ex':'dec';
+const ef={node:'',stage:'',verdict:'',lead:'',state:'',q:''};
+function ed(id){return EDITS[id]||{}}
+function exMatches(x){const e=ed(x.id);if(ef.node&&x.node!==ef.node)return false;if(ef.stage&&x.stage!==ef.stage)return false;if(ef.lead&&x.lead!==ef.lead)return false;
+ const v=e.verdict||x.verdict||'—';if(ef.verdict&&v!==ef.verdict)return false;
+ if(ef.state==='edited'&&!(e.final||e.verdict||e.note))return false;if(ef.state==='flag'&&!e.flag)return false;if(ef.state==='nofinal'&&(x.final||e.final))return false;
+ if(ef.q){const h=[x.id,x.lead,x.node,x.stage,x.leadSaid,x.setterSent,x.final,e.final,x.why,x.rule,(x.tags||[]).join(' '),(x.drafts||[]).join(' ')].join(' ').toLowerCase();if(!h.includes(ef.q))return false}return true}
+function exCard(x){const e=ed(x.id);const v=e.verdict||x.verdict||'—';const fin=e.final!=null&&e.final!==''?e.final:x.final;
+ return `<article class="ex-card ${e.final||e.verdict||e.note?'edited':''} ${e.flag?'flag':''}" data-ex="${esc(x.id)}">
+  <div class="ex-hd"><span class="ex-lead">${esc(x.lead)}</span><span class="ex-date">${esc(x.date||'')}</span>${x.node?`<span class="pill node">${esc(x.node)}</span>`:''}${x.stage?`<span class="pill">${esc(x.stage)}</span>`:''}<span class="pill v${v}">${v}</span>${x.outcome&&x.outcome!=='unknown'?`<span class="pill">${esc(x.outcome)}</span>`:''}${(x.tags||[]).slice(0,4).map(t=>`<span class="pill">${esc(t)}</span>`).join('')}</div>
+  ${x.leadSaid?`<div class="lbl">Lead said</div><div class="bub lead">${esc(x.leadSaid)}</div>`:''}
+  ${x.setterSent?`<div class="lbl">Setter sent</div><div class="bub sent">${esc(x.setterSent)}</div>`:''}
+  ${(x.drafts||[]).length?`<div class="lbl">Earlier drafts</div>${x.drafts.map(d=>`<div class="bub draft">${esc(d)}</div>`).join('')}`:''}
+  ${fin?`<div class="lbl">Final line ${e.final?'(your correction)':x.finalBy?'· '+esc(x.finalBy):''}</div><div class="bub final">${esc(fin)}</div>`:`<div class="lbl" style="color:#b45309">No final line locked</div>`}
+  ${x.why?`<div class="why"><b>Why:</b> ${esc(x.why)}</div>`:''}${x.rule?`<div class="why"><b>Rule:</b> ${esc(x.rule)}</div>`:''}
+  ${e.note?`<div class="leila" style="background:#fff7ed;border-color:#fed7aa"><b style="color:#b45309">Note:</b> ${esc(e.note)}</div>`:''}${e.leila?`<div class="leila"><b>Leila:</b> ${esc(e.leila)}</div>`:''}
+  <div class="tools"><button class="tb" data-exrole="toggle">✏️ Correct / comment</button><button class="tb ${e.flag?'on':''}" data-exrole="flag">${e.flag?'🚩 Flagged wrong':'🚩 Flag as wrong'}</button></div>
+  <div class="ex-edit">
+   <div class="lbl">Verdict</div><div class="vrow">${['✅','⚠️','❌'].map(k=>`<span class="vb ${v===k?'on':''}" data-v="${k}">${k}</span>`).join('')}</div>
+   <div class="lbl">Correct the final line (your exact wording)</div><textarea data-exrole="final" placeholder="${esc(x.final?'Leave empty to keep the line above':'Type the line you would send')}">${esc(e.final||'')}</textarea>
+   <div class="lbl">Note for Leila</div><textarea data-exrole="note" placeholder="Why / context / what to change…">${esc(e.note||'')}</textarea>
+   ${e.ts?`<div class="meta">Saved ${new Date(e.ts).toLocaleString()} by ${esc(e.who||'')}</div>`:''}
+  </div>
+  <div class="src">${esc(x.id)} · ${esc(x.source||'')}</div>
+ </article>`}
+function renderEx(){const main=$('#main');const vis=EX.filter(exMatches);main.innerHTML=vis.length?vis.map(exCard).join(''):'<div class="empty">No examples match.</div>';
+ const ed_=Object.values(EDITS).filter(e=>e.final||e.verdict||e.note||e.flag).length;$('#prog').textContent=`${vis.length} of ${EX.length} examples shown · ${ed_} corrected/flagged`;$('#bar').style.width=(100*ed_/Math.max(1,EX.length))+'%'}
+function fillFilters(){const uniq=k=>[...new Set(EX.map(x=>x[k]).filter(Boolean))].sort();
+ const fill=(id,vals,label)=>{const s=$(id);const cur=s.value;s.innerHTML=`<option value="">${label}</option>`+vals.map(v=>`<option>${esc(v)}</option>`).join('');s.value=cur};
+ fill('#fNode',uniq('node'),'All nodes');fill('#fStage',uniq('stage'),'All stages');fill('#fLead',uniq('lead'),'All leads');$('#exn').textContent=EX.length?`(${EX.length})`:''}
+function setEdit(id,patch){EDITS[id]={...ed(id),...patch};exDirty[id]=true;const n=Object.keys(exDirty).length;const st=$('#status');st.textContent=`${n} unsaved change${n>1?'s':''}…`;st.className='status dirty';clearTimeout(exTimer);exTimer=setTimeout(saveEx,1200)}
+async function saveEx(){const ids=Object.keys(exDirty);if(!ids.length)return;const payload={};for(const id of ids)payload[id]=EDITS[id];
+ try{const r=await fetch('/api/edits',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({edits:payload,who:who.value})});const j=await r.json();if(!j.ok)throw new Error(j.error||'save failed');
+  for(const id of ids){delete exDirty[id];EDITS[id].ts=j.updated;EDITS[id].who=who.value}const st=$('#status');st.textContent=`Saved ✓ ${new Date().toLocaleTimeString()}${j.commit?' · '+j.commit:''}`;st.className='status'}
+ catch(e){const st=$('#status');st.textContent='Not saved — '+e.message+' (tap Save to retry)';st.className='status err'}}
+document.addEventListener('click',e=>{const t=e.target.closest('.tab');if(t){switchTab(t.dataset.tab);return}
+ const c=e.target.closest('.ex-card');if(!c)return;const id=c.dataset.ex;
+ if(e.target.closest('[data-exrole="toggle"]')){c.classList.toggle('open');return}
+ if(e.target.closest('[data-exrole="flag"]')){const f=!ed(id).flag;setEdit(id,{flag:f});c.classList.toggle('flag',f);const b=e.target.closest('.tb');b.classList.toggle('on',f);b.textContent=f?'🚩 Flagged wrong':'🚩 Flag as wrong';return}
+ const vb=e.target.closest('.vb');if(vb){setEdit(id,{verdict:vb.dataset.v});c.querySelectorAll('.vb').forEach(b=>b.classList.toggle('on',b===vb));const pill=c.querySelector('.pill[class*="v"]');if(pill){pill.className='pill v'+vb.dataset.v;pill.textContent=vb.dataset.v}c.classList.add('edited');return}});
+document.addEventListener('input',e=>{const c=e.target.closest('.ex-card');if(!c)return;const r=e.target.dataset.exrole;if(r==='final'||r==='note'){setEdit(c.dataset.ex,{[r]:e.target.value});c.classList.add('edited')}});
+['fNode','fStage','fVerdict','fLead','fState'].forEach(id=>$('#'+id).addEventListener('change',e=>{ef[id.slice(1).toLowerCase()]=e.target.value;renderEx()}));
+$('#exq').addEventListener('input',e=>{ef.q=e.target.value.trim().toLowerCase();renderEx()});
+function switchTab(t){TAB=t;location.hash=t==='ex'?'#ex':'';document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x.dataset.tab===t));
+ const dec=t==='dec';$('#h1').textContent=dec?'FFC Setter Bible — Decisions':'FFC Setter Bible — Examples';$('#chips').style.display=dec?'':'none';$('#q').style.display=dec?'':'none';$('#exfilters').style.display=dec?'none':'';
+ if(dec){render();const total=ITEMS.length,done=ITEMS.filter(it=>isDone(it,get(it.id))).length;$('#prog').textContent=`${done}/${total} answered`}else renderEx();window.scrollTo(0,0)}
+$('#save').onclick=()=>{clearTimeout(timer);clearTimeout(exTimer);save();saveEx()};
+(async()=>{try{const [i,a,x,e]=await Promise.all([fetch('/api/items').then(r=>r.json()),fetch('/api/answers').then(r=>r.json()),fetch('/api/examples').then(r=>r.json()).catch(()=>({examples:[]})),fetch('/api/edits').then(r=>r.json()).catch(()=>({edits:{}}))]);
+ ITEMS=i.items||i;ANS=a.answers||{};EX=x.examples||[];EDITS=e.edits||{};renderChips();fillFilters();switchTab(TAB);$('#status').textContent=a.updated?`Last saved ${new Date(a.updated).toLocaleString()}`:'Nothing saved yet'}catch(e){$('#main').innerHTML='<div class="empty">Failed to load: '+esc(e.message)+'</div>'}})();
 </script></body></html>

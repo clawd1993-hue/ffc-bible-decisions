@@ -1,0 +1,2251 @@
+{
+  "generated": "2026-12-05",
+  "source": "bible/DECISIONS-NEEDED.md",
+  "items": [
+    {
+      "id": "F-01",
+      "section": "FLOW + BLOCKS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "2c opener — \"I hear you\" vs \"Got it\"",
+      "context": "Live doc (12-05): \"I hear you and it's smart to be cautious.\"\nSCRIPT-VERBATIM (12-04 rebuild): \"Got it, it's smart to be cautious.\"\nBoth end with \"…what would need to be true for this to be a yes for you?\"",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "I hear you and it's smart to be cautious.",
+        "Got it, it's smart to be cautious."
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "F-02",
+      "section": "FLOW + BLOCKS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Price in chat rule",
+      "context": "11-23 lock: NO PRICE EVER. Not even a range, not even on the 3rd ask.\nFreddie (12-04): you pushed the conversation further on later asks. What was the outcome?\nKehau post-mortem (11-17) said answer by 2nd ask.",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "A: No price, ever. Packages line on every ask. Freddie was an exception.",
+        "B: Packages line on ask 1 and 2, then one sentence range on ask 3 (no number)."
+      ],
+      "allowOther": true,
+      "fields": [
+        {
+          "label": "C: Your own rule",
+          "placeholder": "[TYPE YOUR OWN RULE HERE]"
+        }
+      ]
+    },
+    {
+      "id": "F-03",
+      "section": "FLOW + BLOCKS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Beginner bridge opener — \"Perfect\"",
+      "context": "Live doc: \"Perfect, no worries then you're exactly who this was built for.\"\nOlder files: \"No worries! you're exactly who this was built for.\"",
+      "prompt": "CONFIRM: \"Perfect\" is intentional  YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "If NO",
+          "placeholder": "what opener?"
+        }
+      ]
+    },
+    {
+      "id": "F-04",
+      "section": "FLOW + BLOCKS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Money-tight ack opener — \"I hear you!\"",
+      "context": "Live doc: \"I hear you! so it sounds like this isn't just a 'nice to have'…\"\nOlder files: \"Totally, it sounds like…\"",
+      "prompt": "CONFIRM: \"I hear you!\" swap is intentional  YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "If NO",
+          "placeholder": "what opener?"
+        }
+      ]
+    },
+    {
+      "id": "F-05",
+      "section": "FLOW + BLOCKS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Burned/scammed opener — \"Ah\" vs \"Ugh\"",
+      "context": "Live doc: \"Ah, sorry to hear that, way more common than people admit.\"\nSCRIPT-VERBATIM (earlier): \"Ugh, sorry to hear that, way more common than people admit.\"",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "Ah, sorry to hear that, way more common than people admit.",
+        "Ugh, sorry to hear that, way more common than people admit."
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "F-06",
+      "section": "FLOW + BLOCKS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "🟢 Msg1 — \"mentioned\" vs \"said\"",
+      "context": "Live doc 12-05: \"You mentioned you want [goal from form]\"\nSCRIPT-VERBATIM 11-18: \"You said you want [goal from form]\"",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "You mentioned you want",
+        "You said you want"
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "F-07",
+      "section": "FLOW + BLOCKS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Proof+Proposal opener",
+      "context": "Live doc 12-05: \"Okay, then let's get you moving\"\nSCRIPT-VERBATIM 12-04: \"So let me get you moving\"",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "Okay, then let's get you moving",
+        "So let me get you moving"
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "F-08",
+      "section": "FLOW + BLOCKS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "2f partner — tense",
+      "context": "Live main script: \"she will answer all your questions directly\"\nBooking doc: \"she answers all your questions directly\"",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "she will answer all your questions directly",
+        "she answers all your questions directly"
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "F-09",
+      "section": "FLOW + BLOCKS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Post-proposal re-engage placeholder",
+      "context": "Two versions exist. Version A (live doc line 1):\n\"Can I ask you something? When you said [X], did you mean [Y] or [Z]?\"\nVersion B (live doc line 2):\n\"Can I ask you something? Earlier you mentioned [X] — are you still feeling that way?\"",
+      "prompt": "PICK ONE and I'll make it the single locked template:",
+      "kind": "pick",
+      "options": [
+        "Version A",
+        "Version B"
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "F-10",
+      "section": "FLOW + BLOCKS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Cara no-sales-call line  (been draft since 11-25)",
+      "context": "Draft: \"Cara, it's not a coaching call, so I don't want to tell you it is…\"\nNever locked. No ruling.",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "Drop it — the canvas route (\"you'll know either way\") covers it"
+      ],
+      "allowOther": true,
+      "fields": [
+        {
+          "label": "Lock it — here's the final line",
+          "placeholder": "[TYPE HERE]"
+        }
+      ],
+      "crossRef": [
+        "O-25"
+      ]
+    },
+    {
+      "id": "F-11",
+      "section": "FLOW + BLOCKS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Tried-before combined ack (orphan draft)",
+      "context": "B suggested 11-27: a combined tried-before line that handles info request AND support need in one message.\nNever tested or locked.",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "Drop it — keep them as separate responses"
+      ],
+      "allowOther": true,
+      "fields": [
+        {
+          "label": "Lock it — here's the line",
+          "placeholder": "[TYPE HERE]"
+        }
+      ]
+    },
+    {
+      "id": "F-12",
+      "section": "FLOW + BLOCKS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": true,
+      "title": "RULE-BREAK — Remorse Msg 1 says \"spend\" twice",
+      "context": "Current: \"…the return on your investment vs what you spend on the tools is what matters…\n         …the ROAS you can generate will far outweigh the ad spend…\"\nRule (12-04): NEVER say spend/spending/spent.",
+      "prompt": "Replacement for both phrases — TYPE HERE:",
+      "kind": "text",
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "Replacement 1 — \"…the return on your investment vs [REPLACE] is what matters…\"",
+          "placeholder": "[REPLACE]"
+        },
+        {
+          "label": "Replacement 2 — \"…the ROAS you can generate will far outweigh the [REPLACE]…\"",
+          "placeholder": "[REPLACE]"
+        }
+      ],
+      "crossRef": [
+        "EX-05"
+      ]
+    },
+    {
+      "id": "F-13",
+      "section": "FLOW + BLOCKS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Support-interrupt — no locked verbatim line",
+      "context": "Rule exists: answer the support need FIRST (access + \"start with video 1\"), gate only after.\nBut there's no locked line for: (1) the support response, (2) the return-to-gate re-entry.",
+      "prompt": "TYPE your two locked lines:",
+      "kind": "text",
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "Support response (access + where to start)",
+          "placeholder": "___________________________________________"
+        },
+        {
+          "label": "Return to gate (re-entry after support resolved)",
+          "placeholder": "___________________________________________"
+        }
+      ]
+    },
+    {
+      "id": "F-14",
+      "section": "FLOW + BLOCKS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Placeholder format — curly vs square brackets",
+      "context": "Live doc uses {Friday - based on the day} in one place, [square brackets] everywhere else.",
+      "prompt": "Confirm standard format:",
+      "kind": "pick",
+      "options": [
+        "[square brackets] everywhere (I'll fix the one curly instance)",
+        "{curly braces} everywhere (I'll update all)"
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "O-01",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Routing after 2c opener — \"I don't know / vague\" response",
+      "context": "21:35 draft (12-04): vague answer → re-ask \"what would need to be true?\"\n21:40 rebuild: vague answer → treat as model (n64 for-me bubble)",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "Vague → re-ask \"what would need to be true?\"",
+        "Vague → n64 for-me bubble (\"That's exactly why we built it this way…\")"
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "O-02",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Three packages lines — pick ONE",
+      "context": "Line A (most used): \"We have different packages depending on where you're at, and that's exactly what [Head Coach] goes through with you.\"\nLine B (2f/2c): \"We have different plans, and [Head Coach] goes through what works for your situation on the call.\"\nLine C (booking doc): \"There are different packages depending on where you're at…\" (cut off, no second sentence)",
+      "prompt": "PICK ONE canonical packages line (copy or write):",
+      "kind": "pick",
+      "options": [
+        "We have different packages depending on where you're at, and that's exactly what [Head Coach] goes through with you.",
+        "We have different plans, and [Head Coach] goes through what works for your situation on the call.",
+        "There are different packages depending on where you're at…"
+      ],
+      "allowOther": true,
+      "fields": [
+        {
+          "label": "Canonical packages line (write your own)",
+          "placeholder": "[TYPE HERE]"
+        }
+      ]
+    },
+    {
+      "id": "O-03",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "What follows the packages line",
+      "context": "Live doc: packages line → straight to proof + proposal\nCanvas (B-locked): packages line → belief test re-ask (Marlene step)",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "Packages line → proof + proposal (live doc)",
+        "Packages line → belief re-ask, THEN proof + proposal (canvas)"
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "O-04",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": true,
+      "title": "Packages line used at \"can't afford\" — intentional?",
+      "context": "11-25 lock: \"NEVER send the packages line as an answer to can't afford.\"\nLive doc 2a:81 and 2b Msg 2: packages line is sent in the money-tight branch.",
+      "prompt": "Is the live doc intentional? YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "If NO",
+          "placeholder": "what goes in the money-tight branch instead?"
+        }
+      ]
+    },
+    {
+      "id": "O-05",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Belief test opener — \"I understand\" vs \"I get it\"",
+      "context": "The belief test appears in 6 places with slightly different openers.\nLive doc 2a has a typo (\"iIf you're being…\") and uses \"I understand, but if…\"\nMost locks use \"I get it, but if…\"",
+      "prompt": "PICK ONE canonical opener for the belief test: (I'll fix the typo and standardise all 6 instances)",
+      "kind": "pick",
+      "options": [
+        "I understand, but if",
+        "I get it, but if"
+      ],
+      "allowOther": true,
+      "crossRef": [
+        "P-10"
+      ]
+    },
+    {
+      "id": "O-06",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "2e time objection — conflicting same-day locks (12-03)",
+      "context": "Lock A (11:38): \"Never tell a busy lead that being busy is the reason they need this.\"\nLock B (later): \"not having time might be the very reason you're stuck\" (used in 2e ack)",
+      "prompt": "Clarify: does the live 2e line stay, with the rule applying only to HOW you frame it?",
+      "kind": "pick",
+      "options": [
+        "YES — keep \"not having time might be the reason you're stuck\" (it's about why they need it, not selling on busyness)"
+      ],
+      "allowOther": true,
+      "fields": [
+        {
+          "label": "NO — rewrite 2e ack to avoid that framing",
+          "placeholder": "[TYPE HERE]"
+        }
+      ]
+    },
+    {
+      "id": "O-07",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "2b Msg 3 \"clear yes\" extra sentence",
+      "context": "Canvas lock: Msg 3 opens with \"Great, [name]! So just to confirm…\" before the day-pick.\nLive doc: starts directly at the day-pick, no opening sentence.",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "Keep the opening sentence: \"Great, [name]! So just to confirm…\" then day-pick",
+        "Start directly at the day-pick (live doc version)"
+      ],
+      "allowOther": true,
+      "crossRef": [
+        "O-20"
+      ]
+    },
+    {
+      "id": "O-08",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Post-call PP question — which version",
+      "context": "Version A (bank, 11-21; B used this 12-04): \"Can I ask — when you said the investment wasn't right, was it more that the number felt high, or that you weren't sure it would work for you?\"\nVersion B (rewrite, 12-02): \"Quick one — was it more the investment side or whether it'd actually work for your situation?\"",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "Version A (11-21 bank)",
+        "Version B (12-02 rewrite)"
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "O-09",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Post-call FIT isolate pre-call vs post-call wording",
+      "context": "Pre-call: \"Just so I understand, is it more the investment side, or whether it'd work for your situation?\"\nPost-call: \"Smart move. Just so I understand — is it more [X] or [Y]?\" (Lucia origin, different phrasing)",
+      "prompt": "PICK ONE canonical isolate line for post-call (can be same as pre-call or different):",
+      "kind": "pick",
+      "options": [
+        "Same as pre-call"
+      ],
+      "allowOther": true,
+      "fields": [
+        {
+          "label": "Different — here's the post-call version",
+          "placeholder": "[TYPE HERE]"
+        }
+      ]
+    },
+    {
+      "id": "O-10",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Live doc Elite framing in booking doc — not approved",
+      "context": "Booking doc (live) has an Elite section with wording B never approved.\nB's locked Elite definition (from SCRIPT-VERBATIM) is different and more precise.\n(Connects to C-OBJ-01 / C-OBJ-02 which need Michael for the facts first.)",
+      "prompt": "Once Michael confirms the Elite facts: should I use your locked SCRIPT-VERBATIM definition?",
+      "kind": "pick",
+      "options": [
+        "YES — use my locked definition once Michael confirms facts"
+      ],
+      "allowOther": true,
+      "fields": [
+        {
+          "label": "NO — rewrite",
+          "placeholder": "[TYPE HERE after Michael confirms]"
+        }
+      ]
+    },
+    {
+      "id": "O-11",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": true,
+      "title": "\"Honestly\" — scope of ban",
+      "context": "11-26 rule: \"honestly\" is banned in lead-facing lines.\nBut it appears in 7 B-locked objection lines (some after 11-26).\nExamples: \"Honestly the fact that you're asking this question…\" / \"Honestly this is one of the most common…\"",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "Ban is absolute — rewrite all 7. I'll draft replacements.",
+        "\"Honestly\" is OK in objection handlers (not in the main flow). 11-26 rule applies to the script flow only."
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "O-12",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": true,
+      "title": "\"I hear you\" / \"Fair enough\" — scope of ban",
+      "context": "11-27 rule: both banned.\nThey open: 2c, Marlene, 2a-maybe, 4a, nurture-yellow.\nSeveral of these were locked AFTER 11-27.",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "Ban is absolute — rewrite all openers. I'll draft replacements.",
+        "These openers are exceptions. 11-27 rule applies to follow-up messages only."
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "O-13",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": true,
+      "title": "\"Just curious\" — scope of ban",
+      "context": "11-23 rule: \"just curious\" is banned.\nB locked it into the 2f partner line (12-02) and three other objection lines after the ban.",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "Ban is absolute — rewrite the 4 lines. I'll draft replacements."
+      ],
+      "allowOther": true,
+      "fields": [
+        {
+          "label": "\"Just curious\" is OK in specific objection handlers (list them here)",
+          "placeholder": "[TYPE]"
+        }
+      ]
+    },
+    {
+      "id": "O-14",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": true,
+      "title": "\"Money\" in lead lines — scope of ban",
+      "context": "Rule: \"money\" banned in lead-facing lines.\nB locked three lines containing it (one on 12-01, after the ban).\nExamples: \"not about money, it's about whether this is the right fit\"",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "Ban is absolute — rewrite all 3. I'll draft replacements.",
+        "\"Money\" is OK when it's the lead's framing being reflected back."
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "O-15",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": true,
+      "title": "\"Pay/paying/cost\" in post-call money handlers",
+      "context": "Rule: never say pay/paying/cost.\n4 B-locked post-call handlers contain them (one entry explicitly bans the words then uses them in the handler in the same block).",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "Ban is absolute — rewrite all 4. I'll draft replacements.",
+        "\"Pay/cost\" is OK in post-call contexts where the lead raised money first."
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "O-16",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": true,
+      "title": "\"Spend\" in 2d time handler",
+      "context": "Lock (12-04): NEVER say spend/spending/spent.\n2d lock (earlier): \"…exactly where the [ad] spend goes before you find what works.\"\nLive doc already updated the ad-spend phrase to \"months can go by\".\nBut a separate 2d handler in SCRIPT-VERBATIM still uses \"spend\" for time, not money.",
+      "prompt": "Replacement for the time-spend phrase:",
+      "kind": "text",
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "Replacement (Current: \"…that's where [spend] goes before you find the rhythm\")",
+          "placeholder": "___________________________________________"
+        }
+      ]
+    },
+    {
+      "id": "O-17",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Guarantee block — which version",
+      "context": "Version A (B's post-Kehau rule, simple): one line + gym analogy.\nVersion B (locked guarantee block, later): 6-step block with Marlene comparison line.\nThey conflict on whether we \"guarantee results\" (B's locked Elite definition includes it; guarantee block says no one can).",
+      "prompt": "This connects to what Michael confirms (C-OBJ-01). Once he confirms:",
+      "kind": "pick",
+      "options": [
+        "Use Version A (simple, one line)",
+        "Use Version B (full block)"
+      ],
+      "allowOther": true,
+      "fields": [
+        {
+          "label": "Rewrite with Michael's facts",
+          "placeholder": "[TYPE HERE after Michael confirms]"
+        }
+      ],
+      "crossRef": [
+        "M-04",
+        "P-03"
+      ]
+    },
+    {
+      "id": "O-18",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "\"Think about it\" handler — been draft since 11-20",
+      "context": "In live booking doc, flagged \"B to pick\" on 11-20. Never resolved.\nOptions from that session: (1) day-pick question, (2) permission question, (3) [your own]",
+      "prompt": "Lock the \"think about it\" line — OR drop it and route to the standard 2a/2c handler:",
+      "kind": "pick",
+      "options": [
+        "DROP IT"
+      ],
+      "allowOther": true,
+      "fields": [
+        {
+          "label": "Lock the \"think about it\" line",
+          "placeholder": "[TYPE HERE]"
+        }
+      ],
+      "crossRef": [
+        "P-21"
+      ]
+    },
+    {
+      "id": "O-19",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Post-call UQ 🔴 line — not approved + contains banned word",
+      "context": "Booking doc has a \"post-call unique qualifier\" line B never approved.\nIt opens with a banned word (flagged but not visible here — confirm you want me to show you).",
+      "prompt": "Show me the full line so I can rule on it  YES / NO — OR drop it entirely from the booking doc: DROP IT",
+      "kind": "pick",
+      "options": [
+        "YES",
+        "NO",
+        "DROP IT"
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "O-20",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "2b \"clear yes\" Msg 3 extra opening sentence",
+      "context": "(See O-07 above — same conflict, confirming you saw both instances.)",
+      "prompt": "Already handled at O-07 above — just confirm: YES (same answer applies)",
+      "kind": "info",
+      "duplicateOf": "O-07",
+      "options": [
+        "YES (same answer applies)"
+      ],
+      "allowOther": false,
+      "crossRef": [
+        "O-07"
+      ]
+    },
+    {
+      "id": "O-21",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Burned-before: Hormozi Associate step — no FFC story, no intro line",
+      "context": "The 48h Michael-call/student-intro offer has been owed since 11-25.\nNo line locked. No story. Only Andrew Harris mentioned (post-call only).",
+      "prompt": "Supply:",
+      "kind": "text",
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "One burned-before student story (2–3 sentences max)",
+          "placeholder": "[TYPE HERE]"
+        },
+        {
+          "label": "Locked \"intro offer\" line",
+          "placeholder": "[TYPE HERE]"
+        }
+      ],
+      "example": "Example frame: \"What I can do is get you on a quick call with Michael and one of our students who came from the same place. I can set that up within 48 hours if you want.\""
+    },
+    {
+      "id": "O-22",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Hormozi raw lines with banned words — merge pass needed",
+      "context": "15 Hormozi objection numbers have no FFC wording.\n3 raw lines contain banned words (spend, cost, \"It's good that it's a lot\").\nThese were queued for live leads as-is on 12-03.",
+      "prompt": "For now: should I mark all 15 as \"FFC line needed, do not use\" in the Bible?",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "If NO",
+          "placeholder": "tell me which ones are OK to use in the meantime"
+        }
+      ]
+    },
+    {
+      "id": "O-23",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "\"Later\" exit — does lead name the date or does setter?",
+      "context": "Hormozi: lead names the return date (\"When were you planning on letting me know?\")\nFFC nurture-yellow: setter names the date (\"I'll check in with you on [Christmas eg.]\")",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "Setter names the date (current FFC line)",
+        "Lead names the date — add: \"When were you thinking of getting back to it?\" before the nurture-yellow line"
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "O-24",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "2c/2d argue vs isolate — intentional design?",
+      "context": "2d DIY line: \"if doing it alone was going to get you there, you'd probably be there by now\" (cost-of-inaction jab, no prior isolate)\nn64 for-me: \"That's exactly why we built it this way, so instead of figuring it out alone…\" (assertion, no question)\nHormozi says isolate BEFORE addressing. Both were B-locked.",
+      "prompt": "Confirm these are intentional departures from the Hormozi isolate step?",
+      "kind": "pick",
+      "options": [
+        "YES — they're by design. Note it in the Bible so the bot doesn't add an isolate before them.",
+        "NO — add an isolate step before each. I'll draft the question."
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "O-25",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "\"Sales pitch\" objection",
+      "context": "Canvas route: \"you'll know either way by the end\" → route to 3\nDead bank: \"it's not a sales pitch\" (banned — meta-talk about the call per 11-25 rule)\nCara draft (C-FLOW-10): separate issue, already in F-10 above",
+      "prompt": "Confirm: canvas route is the ONLY answer and it doesn't break the meta-talk rule?",
+      "kind": "pick",
+      "options": [
+        "YES — confirm this route"
+      ],
+      "allowOther": true,
+      "fields": [
+        {
+          "label": "NO — here's the correct line",
+          "placeholder": "[TYPE HERE]"
+        }
+      ],
+      "crossRef": [
+        "F-10"
+      ]
+    },
+    {
+      "id": "O-26",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Nine objections with answers only in the dead bank",
+      "context": "Age, TikTok, saturation, pyramid/MLM, faceless privacy, upsells, scam, DIY timeline, \"too much work\"\nThe dead bank has lines for each but all contain banned items.\nFacts inside some (60s/70s students, FB/IG not TikTok, 2h/day for the challenge) need Michael confirmation.",
+      "prompt": "For each — pick: Lock a new line OR \"not handled in chat → call\"",
+      "kind": "multi",
+      "allowOther": true,
+      "sub": [
+        {
+          "id": "O-26-age",
+          "label": "Age",
+          "kind": "pick",
+          "options": [
+            "NEW LINE",
+            "NOT IN CHAT"
+          ],
+          "allowOther": true
+        },
+        {
+          "id": "O-26-tiktok",
+          "label": "TikTok",
+          "kind": "pick",
+          "options": [
+            "NEW LINE",
+            "NOT IN CHAT"
+          ],
+          "allowOther": true
+        },
+        {
+          "id": "O-26-saturation",
+          "label": "Saturation",
+          "kind": "pick",
+          "options": [
+            "NEW LINE",
+            "NOT IN CHAT"
+          ],
+          "allowOther": true
+        },
+        {
+          "id": "O-26-pyramid-mlm",
+          "label": "Pyramid/MLM",
+          "kind": "pick",
+          "options": [
+            "NEW LINE",
+            "NOT IN CHAT"
+          ],
+          "allowOther": true
+        },
+        {
+          "id": "O-26-faceless-privacy",
+          "label": "Faceless privacy",
+          "kind": "pick",
+          "options": [
+            "NEW LINE",
+            "NOT IN CHAT"
+          ],
+          "allowOther": true
+        },
+        {
+          "id": "O-26-upsells",
+          "label": "Upsells",
+          "kind": "pick",
+          "options": [
+            "NEW LINE",
+            "NOT IN CHAT"
+          ],
+          "allowOther": true
+        },
+        {
+          "id": "O-26-scam",
+          "label": "Scam",
+          "kind": "pick",
+          "options": [
+            "NEW LINE",
+            "NOT IN CHAT"
+          ],
+          "allowOther": true
+        },
+        {
+          "id": "O-26-diy-timeline",
+          "label": "DIY timeline",
+          "kind": "pick",
+          "options": [
+            "NEW LINE",
+            "NOT IN CHAT"
+          ],
+          "allowOther": true
+        },
+        {
+          "id": "O-26-too-much-work",
+          "label": "Too much work",
+          "kind": "pick",
+          "options": [
+            "NEW LINE",
+            "NOT IN CHAT"
+          ],
+          "allowOther": true
+        }
+      ],
+      "crossRef": [
+        "M-08"
+      ]
+    },
+    {
+      "id": "O-27",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "\"I already bought the done-for-you / $97 product\" (recurring)",
+      "context": "Kimberly, William: thought VIP = DFY. Was sent dead bank wording 5 days after bank was declared dead.\nNo locked line for this gate objection.",
+      "prompt": "Lock the VIP vs Elite clarification line:",
+      "kind": "text",
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "VIP vs Elite clarification line",
+          "placeholder": "[TYPE HERE]"
+        }
+      ],
+      "example": "Frame: VIP = digital product vault (50+ products to sell). Elite = the DFY build + licence + coaching.\nExample: \"The VIP is the product vault — you get 50+ digital products to sell. Elite is the done-for-you side, that's where [Head Coach] builds the whole thing for you.\""
+    },
+    {
+      "id": "O-28",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "\"Won't work for me\" handler consolidation",
+      "context": "Pre-call: n64 for-me bubble (live doc)\nPost-call: B-sent \"Mary Beth belief line\" (locked in memory, not in doc)\nDead bank: \"fear vs fact\" close (banned framing)\nHormozi #23 (recipe/cake): mapped to Julie/Ivory, no FFC line",
+      "prompt": "Confirm:",
+      "kind": "multi",
+      "allowOther": true,
+      "sub": [
+        {
+          "id": "O-28-precall",
+          "label": "Pre-call → n64 (keep as is)",
+          "kind": "confirm",
+          "options": [
+            "YES",
+            "NO"
+          ],
+          "allowOther": false
+        },
+        {
+          "id": "O-28-postcall",
+          "label": "Post-call → generalise the Mary Beth belief line — Generalise it?",
+          "kind": "confirm",
+          "context": "Current: \"The only question is whether you think it's possible for someone like you…\"",
+          "options": [
+            "YES (I'll make it generic)",
+            "NO"
+          ],
+          "allowOther": true,
+          "fields": [
+            {
+              "label": "NO — your preferred version",
+              "placeholder": "TYPE your preferred version"
+            }
+          ]
+        },
+        {
+          "id": "O-28-hormozi23",
+          "label": "Hormozi #23: add an FFC recipe/cake wording?",
+          "kind": "confirm",
+          "options": [
+            "YES",
+            "NO"
+          ],
+          "allowOther": true,
+          "fields": [
+            {
+              "label": "Here's mine",
+              "placeholder": "[TYPE]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "O-29",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Comma rule retroactive?",
+      "context": "12-02 rule: max 1 comma per sentence. Split long sentences instead.\nThe guarantee block, 2d, 2e, Marlene line, and PP question all break it. All were locked before 12-02.",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "Retroactive — rewrite all locked lines that break it. I'll draft and show you.",
+        "New locks only — existing locked lines grandfather in. Apply rule to new writes only."
+      ],
+      "allowOther": true,
+      "crossRef": [
+        "RU-03"
+      ]
+    },
+    {
+      "id": "O-30",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Refund / threats / \"scam\" — no verbatim lines locked",
+      "context": "Rule exists: threats → Michael, support@ for access, no apology, state facts.\nNo locked line for: (1) refund request, (2) threats/\"scam\" pre-purchase.\n(Connects to C-FLOW-41 support-interrupt from FLOW section above.)",
+      "prompt": "Lock two lines:",
+      "kind": "text",
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "Refund request (after purchase)",
+          "placeholder": "___________________________________________"
+        },
+        {
+          "label": "Threats / \"scam\" accusation",
+          "placeholder": "___________________________________________"
+        }
+      ],
+      "example": "Refund — Example: \"Your access is live right now — [link]. For billing questions, our team handles that at support@. What can I help with?\"\nThreats — Example: \"Your access is yours — [link]. For anything else, support@ has you covered. Take care.\""
+    },
+    {
+      "id": "O-31",
+      "section": "OBJECTIONS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Post-call 4a money-ask count — 2 or 3 no's before stop?",
+      "context": "Live booking doc 4a: 3 money asks before the two-no rule kicks in.\nThe two-no rule (locked) says stop after 2 money no's.\nTwo memory files have different counts.",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "2 money no's = stop (locked rule, honour it)",
+        "3 money asks is correct for post-call specifically, 2-no rule is pre-call only"
+      ],
+      "allowOther": true,
+      "crossRef": [
+        "RU-05"
+      ]
+    },
+    {
+      "id": "P-01",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "Canvas y_2c: update \"what would make this a yes?\" → \"what would need to be true\"",
+      "context": "",
+      "prompt": "CONFIRM: YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false
+    },
+    {
+      "id": "P-02",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "Canvas n64: add missing phrase \"so instead of figuring it out alone, our team builds it for you.\"",
+      "context": "",
+      "prompt": "CONFIRM: YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false
+    },
+    {
+      "id": "P-03",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "Canvas y_2c_guar: replace Marlene line with the locked guarantee block",
+      "context": "",
+      "prompt": "CONFIRM: YES / NO (wait until O-17 guarantee version is decided)",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false,
+      "crossRef": [
+        "O-17"
+      ]
+    },
+    {
+      "id": "P-04",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "Live doc \"just money\" branch: replace \"if this worked\" with \"what would actually change\"",
+      "context": "(12-01 lock by B, explicitly replaces that phrase)",
+      "prompt": "CONFIRM: YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false
+    },
+    {
+      "id": "P-05",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "2e permanent-busy line: add \"because you'll be busy again either way\"",
+      "context": "(locked 12-03, missing from doc)",
+      "prompt": "CONFIRM: YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false
+    },
+    {
+      "id": "P-06",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "2e formatting: fix the duplicate \".) Permanent\" label for the two 0-hours branches",
+      "context": "",
+      "prompt": "CONFIRM: YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false
+    },
+    {
+      "id": "P-07",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "Why-now re-ask line: add it to the doc (locked 12-01, exists in SCRIPT-VERBATIM only)",
+      "context": "",
+      "prompt": "CONFIRM: YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false
+    },
+    {
+      "id": "P-08",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "New-year price rise line: add to doc (locked, used on Haylee, missing)",
+      "context": "",
+      "prompt": "Confirm which section it belongs in:",
+      "kind": "pick",
+      "options": [
+        "2b-close",
+        "4a-post-call",
+        "both"
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "P-09",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "2c burned-before \"funnel loses me\" opener: add to doc (locked 11-30, Julie case)",
+      "context": "",
+      "prompt": "Confirm placement:",
+      "kind": "pick",
+      "options": [
+        "2c section",
+        "Module 03 objections"
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "P-10",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "Live doc belief test 2a: fix typo \"iIf you're being…\" → \"If you're being…\"",
+      "context": "",
+      "prompt": "CONFIRM: YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false,
+      "crossRef": [
+        "O-05"
+      ]
+    },
+    {
+      "id": "P-11",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "2b Msg 2 doubt-after-yes: add re-ask step from canvas (lead who flips to doubt → model/for-me → call ask)",
+      "context": "",
+      "prompt": "CONFIRM: YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false
+    },
+    {
+      "id": "P-12",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "\"Both\" answer for a no-income lead: add to doc (canvas route exists, doc route missing)",
+      "context": "",
+      "prompt": "CONFIRM: YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false
+    },
+    {
+      "id": "P-13",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "2e hours label: update \"1-5 hours\" → \"any number / don't know\" (canvas lock)",
+      "context": "",
+      "prompt": "CONFIRM: YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false
+    },
+    {
+      "id": "P-14",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "Julia split sub-case (post-call): add to booking doc (B-final, memory only)",
+      "context": "",
+      "prompt": "CONFIRM: YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false
+    },
+    {
+      "id": "P-15",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "Mary Beth \"pay from profits\" chain: add to booking doc (B-final, memory only)",
+      "context": "",
+      "prompt": "CONFIRM: YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false
+    },
+    {
+      "id": "P-16",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "Haggler + \"0 investment\" conditional close: add to booking doc (B-final, memory only)",
+      "context": "",
+      "prompt": "CONFIRM: YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false
+    },
+    {
+      "id": "P-17",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "Post-call handler (skipped dig): add re-entry line to booking doc (B-locked, memory only)",
+      "context": "",
+      "prompt": "CONFIRM: YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false
+    },
+    {
+      "id": "P-18",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "2f partner-on-board sub-case: add to doc (B-locked, memory only)",
+      "context": "",
+      "prompt": "Confirm: YES / NO — Kristen partner dig still needs sign-off (see O-30)",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false,
+      "crossRef": [
+        "O-30"
+      ]
+    },
+    {
+      "id": "P-19",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "Sub-7 answer route: add \"what would make it a 10\" step to doc (B 11-23, missing)",
+      "context": "",
+      "prompt": "CONFIRM: YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false
+    },
+    {
+      "id": "P-20",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "\"Send me the info / see inside / talk to someone\" 2c bullet: re-add to doc (dropped in 12-04 rebuild)",
+      "context": "",
+      "prompt": "CONFIRM: YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false
+    },
+    {
+      "id": "P-21",
+      "section": "DOC PATCHES",
+      "owner": "B",
+      "status": "🟡",
+      "ruleBreak": false,
+      "title": "Booking doc \"think about it\" time-objection: same as O-18 — handled once you rule there",
+      "context": "(no confirm needed here, follows O-18 answer)",
+      "prompt": "",
+      "kind": "info",
+      "duplicateOf": "O-18",
+      "allowOther": false,
+      "crossRef": [
+        "O-18"
+      ]
+    },
+    {
+      "id": "M-01",
+      "section": "MICHAEL SIGN-OFFS",
+      "owner": "Michael",
+      "status": "🔴",
+      "ruleBreak": false,
+      "title": "2b two-question shape",
+      "context": "B suggested a simpler 2-message variant (Msg 1 = belief test only). Never tested. Michael to sign off on testing.",
+      "prompt": "Michael's answer:",
+      "kind": "text",
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "Michael's answer",
+          "placeholder": "___________________________________________"
+        }
+      ]
+    },
+    {
+      "id": "M-02",
+      "section": "MICHAEL SIGN-OFFS",
+      "owner": "Michael",
+      "status": "🔴",
+      "ruleBreak": false,
+      "title": "2c model/for-me diagnostic branch",
+      "context": "Added to canvas and live doc but no Michael sign-off captured.",
+      "prompt": "Michael's answer:",
+      "kind": "text",
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "Michael's answer",
+          "placeholder": "___________________________________________"
+        }
+      ]
+    },
+    {
+      "id": "M-03",
+      "section": "MICHAEL SIGN-OFFS",
+      "owner": "Michael",
+      "status": "🔴",
+      "ruleBreak": false,
+      "title": "Form credit-yes rule",
+      "context": "When form says credit is yes, is that scored as a 1 or treated differently?",
+      "prompt": "Michael's answer:",
+      "kind": "text",
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "Michael's answer",
+          "placeholder": "___________________________________________"
+        }
+      ],
+      "crossRef": [
+        "R-05"
+      ]
+    },
+    {
+      "id": "M-04",
+      "section": "MICHAEL SIGN-OFFS",
+      "owner": "Michael",
+      "status": "🔴",
+      "ruleBreak": false,
+      "title": "\"Guaranteed results\" — what IS the guarantee?",
+      "context": "Locked Elite definition says \"guaranteed results\". Guarantee block says no one can guarantee. What does FFC actually promise?",
+      "prompt": "Michael's answer:",
+      "kind": "text",
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "Michael's answer",
+          "placeholder": "___________________________________________"
+        }
+      ],
+      "crossRef": [
+        "O-17",
+        "R-07"
+      ]
+    },
+    {
+      "id": "M-05",
+      "section": "MICHAEL SIGN-OFFS",
+      "owner": "Michael",
+      "status": "🔴",
+      "ruleBreak": false,
+      "title": "Elite product-load",
+      "context": "Does Elite come with products already loaded or not? (All locked lines say yes; B's 11-19 offer fact says no.)",
+      "prompt": "Michael's answer:",
+      "kind": "text",
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "Michael's answer",
+          "placeholder": "___________________________________________"
+        }
+      ]
+    },
+    {
+      "id": "M-06",
+      "section": "MICHAEL SIGN-OFFS",
+      "owner": "Michael",
+      "status": "🔴",
+      "ruleBreak": false,
+      "title": "Monthly tools cost inside Elite",
+      "context": "What does a student actually pay each month? (Two dead-bank prices: $1/mo vs $97/mo. One-off Shelby waiver treated as standard in remorse blocks.)",
+      "prompt": "Michael's answer:",
+      "kind": "text",
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "Michael's answer",
+          "placeholder": "___________________________________________"
+        }
+      ],
+      "crossRef": [
+        "R-06"
+      ]
+    },
+    {
+      "id": "M-07",
+      "section": "MICHAEL SIGN-OFFS",
+      "owner": "Michael",
+      "status": "🔴",
+      "ruleBreak": false,
+      "title": "Values objection (AI product, staged reviews)",
+      "context": "What's the accurate answer? Autumn flagged it 12-04.",
+      "prompt": "Michael's answer:",
+      "kind": "text",
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "Michael's answer",
+          "placeholder": "___________________________________________"
+        }
+      ]
+    },
+    {
+      "id": "M-08",
+      "section": "MICHAEL SIGN-OFFS",
+      "owner": "Michael",
+      "status": "🔴",
+      "ruleBreak": false,
+      "title": "Dead-bank facts to verify (still true? confirm or retire)",
+      "context": "- Students in their 60s and 70s doing \"extremely well\" — still use?\n- FB/IG ads only (no TikTok) — still accurate?\n- 2+ hours/day needed for the challenge — still the number?\n- $100k/day TAM line for saturation objection — still use?",
+      "prompt": "Michael confirms each: YES still true / NO retire it",
+      "kind": "multi",
+      "allowOther": false,
+      "sub": [
+        {
+          "id": "M-08-60s-70s",
+          "label": "Students in their 60s and 70s doing \"extremely well\" — still use?",
+          "kind": "confirm",
+          "options": [
+            "YES still true",
+            "NO retire it"
+          ],
+          "allowOther": false
+        },
+        {
+          "id": "M-08-fb-ig",
+          "label": "FB/IG ads only (no TikTok) — still accurate?",
+          "kind": "confirm",
+          "options": [
+            "YES still true",
+            "NO retire it"
+          ],
+          "allowOther": false
+        },
+        {
+          "id": "M-08-2h-day",
+          "label": "2+ hours/day needed for the challenge — still the number?",
+          "kind": "confirm",
+          "options": [
+            "YES still true",
+            "NO retire it"
+          ],
+          "allowOther": false
+        },
+        {
+          "id": "M-08-tam",
+          "label": "$100k/day TAM line for saturation objection — still use?",
+          "kind": "confirm",
+          "options": [
+            "YES still true",
+            "NO retire it"
+          ],
+          "allowOther": false
+        }
+      ],
+      "crossRef": [
+        "O-26"
+      ]
+    },
+    {
+      "id": "M-09",
+      "section": "MICHAEL SIGN-OFFS",
+      "owner": "Michael",
+      "status": "🔴",
+      "ruleBreak": false,
+      "title": "Average earnings / timeline to results",
+      "context": "Hormozi #24 — what's the honest FFC answer?\n(No locked line. Any timeline stated is a fact Michael must verify.)",
+      "prompt": "Michael's answer:",
+      "kind": "text",
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "Michael's answer",
+          "placeholder": "___________________________________________"
+        }
+      ]
+    },
+    {
+      "id": "R-01",
+      "section": "RANKING + OFFER FACTS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Pick the master ranking doc",
+      "context": "Two live ranking docs exist: lead-ranking-rules.md (12-04, newer) and lead-ranking-sop.md.\nThey overlap but have different edge cases. Neither is declared the winner.",
+      "prompt": "PICK ONE as the base, I'll port the missing edge cases from the other and archive it:",
+      "kind": "pick",
+      "options": [
+        "lead-ranking-rules.md (12-04) is the master",
+        "lead-ranking-sop.md is the master"
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "R-02",
+      "section": "RANKING + OFFER FACTS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "US + not working + <$1k + credit yes → 3️⃣ or ❌?",
+      "context": "lead-ranking-sop.md: this profile = ❌\nlead-ranking-rules.md: this profile = 3️⃣ (rank it, setter works the objection)",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "❌ — no go regardless of credit yes",
+        "3️⃣ — rank it, let the setter handle the money conversation"
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "R-03",
+      "section": "RANKING + OFFER FACTS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "1️⃣ threshold — does it require $5k+ in savings/accessible funds?",
+      "context": "lead-ranking-rules.md: 1️⃣ requires $5k+\nbernadeta-workstream.md reference: $4,997 (the actual Elite price)",
+      "prompt": "Confirm the 1️⃣ threshold:",
+      "kind": "pick",
+      "options": [
+        "$5k+ accessible funds",
+        "$4,997+ (match the Elite price exactly)"
+      ],
+      "allowOther": true,
+      "fields": [
+        {
+          "label": "Different number",
+          "placeholder": "[TYPE HERE]"
+        }
+      ]
+    },
+    {
+      "id": "R-04",
+      "section": "RANKING + OFFER FACTS",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Challenge price — $7 or $6.95?",
+      "context": "setter-bible-project.md + bernadeta-workstream.md: \"$7\"\nffc-offer-and-funnel.md: \"$6.95\"",
+      "prompt": "PICK ONE canonical price:",
+      "kind": "pick",
+      "options": [
+        "$7",
+        "$6.95"
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "R-05",
+      "section": "RANKING + OFFER FACTS",
+      "owner": "Michael",
+      "status": "🔴",
+      "ruleBreak": false,
+      "title": "Form credit-yes rule — awaiting Michael",
+      "context": "When the form says credit = yes, does that move a lead up one rank or change nothing?\nBoth ranking docs are ambiguous on this. B flagged it needs Michael's call.",
+      "prompt": "Michael's answer:",
+      "kind": "text",
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "Michael's answer",
+          "placeholder": "___________________________________________"
+        }
+      ],
+      "crossRef": [
+        "M-03"
+      ]
+    },
+    {
+      "id": "R-06",
+      "section": "RANKING + OFFER FACTS",
+      "owner": "Michael",
+      "status": "🔴",
+      "ruleBreak": false,
+      "title": "7Labs Elite waiver — policy or one-off?",
+      "context": "Remorse blocks state \"7Labs hosting is covered on his behalf\" as if it's standard.\nbernadeta-workstream.md explicitly says this was a Shelby-specific waiver and NOT standard policy.",
+      "prompt": "Michael confirms the actual policy:",
+      "kind": "text",
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "Michael's answer",
+          "placeholder": "___________________________________________"
+        }
+      ],
+      "crossRef": [
+        "M-06"
+      ]
+    },
+    {
+      "id": "R-07",
+      "section": "RANKING + OFFER FACTS",
+      "owner": "B",
+      "status": "🔴",
+      "ruleBreak": false,
+      "title": "Guarantee language — \"guaranteed results\" in Elite vs guarantee block",
+      "context": "B's locked Elite definition includes \"guaranteed results.\"\nThe guarantee block says no one can guarantee results.\n(Same as M-04 above — confirming you saw it in both sections.)",
+      "prompt": "Already listed at M-04. Mark it seen:  ✓ SEEN / DUPLICATE — ignore here",
+      "kind": "info",
+      "duplicateOf": "M-04",
+      "options": [
+        "SEEN"
+      ],
+      "allowOther": false,
+      "crossRef": [
+        "M-04"
+      ]
+    },
+    {
+      "id": "RU-01",
+      "section": "RULES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Isolate step — always or only when unknown?",
+      "context": "12-03 lock (SCRIPT-VERBATIM): \"ALWAYS ask the isolate.\"\nRP3 same day: isolate was marked ❌ in a situation where the doubt was already stated.\nTwo opposite instructions on the same day.",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "ALWAYS isolate — no exceptions (12-03 lock wins)",
+        "Only isolate when the reason is unknown (RP3 ❌ was correct)",
+        "Isolate always EXCEPT when the lead already stated the reason clearly"
+      ],
+      "allowOther": true,
+      "crossRef": [
+        "EX-01"
+      ]
+    },
+    {
+      "id": "RU-02",
+      "section": "RULES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "\"Quick one / quick question\" — ban scope",
+      "context": "11-25 ban: \"quick one\" is a tic, banned.\nBut it's locked in Step 1 body (highest-volume line) and NOT RESPONDING block in booking doc.",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "Ban is absolute — rewrite both. I'll draft replacements.",
+        "Step 1 is grandfathered — only new lines must follow the ban."
+      ],
+      "allowOther": true,
+      "fields": [
+        {
+          "label": "Exception list",
+          "placeholder": "[TYPE which lines keep it]"
+        }
+      ],
+      "crossRef": [
+        "OUT-06"
+      ]
+    },
+    {
+      "id": "RU-03",
+      "section": "RULES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Comma rule — retroactive or new-locks-only?",
+      "context": "(Same question as O-29 above — scope clarification)\n12-02 rule: max 1 comma per sentence. 15+ violations in B's own locked lines.",
+      "prompt": "Already answered at O-29? Then: SAME ANSWER AS O-29",
+      "kind": "info",
+      "duplicateOf": "O-29",
+      "options": [
+        "SAME ANSWER AS O-29"
+      ],
+      "allowOther": false,
+      "crossRef": [
+        "O-29"
+      ]
+    },
+    {
+      "id": "RU-04",
+      "section": "RULES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "\"Hey [name] 👋\" — banned or allowed?",
+      "context": "setter-onepager (11-19): bans \"Hey [name] 👋\" as an opener.\nBut it appears throughout the booking doc and check-in messages as the standard opener.",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "Banned everywhere — I'll draft replacements for all check-in openers.",
+        "Allowed in booking/outcomes doc (not in the main setter flow).",
+        "Allowed everywhere — overrule the onepager note."
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "RU-05",
+      "section": "RULES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Two-money-no rule — does the Outcomes 4a path honour it?",
+      "context": "The rule: 2 money no's = stop.\nThe booking doc outcomes 4a money path runs through 3–4 money-related sub-blocks before stopping.",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "The 4a path breaks the rule — shorten it to 2 exchanges then stop.",
+        "Post-call is a different context — 4a path is correct, the 2-no rule applies to pre-call chat only."
+      ],
+      "allowOther": true,
+      "crossRef": [
+        "O-31"
+      ]
+    },
+    {
+      "id": "RU-06",
+      "section": "RULES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "\"Threats → Michael\" — where does the rule live?",
+      "context": "The rule exists in daily notes and AGENTS.md (Leila-only).\nIt's not in bernadeta-messaging-style.md or any setter-facing file.\nNo verbatim line for the bot to send.",
+      "prompt": "Confirm: should I add this rule to bernadeta-messaging-style.md + supply the verbatim line?",
+      "kind": "pick",
+      "options": [
+        "YES — add rule, draft me a line to approve: [I'LL DRAFT ONE]",
+        "Not needed — this won't come up for the bot"
+      ],
+      "allowOther": true,
+      "fields": [
+        {
+          "label": "YES — add rule + here's my line",
+          "placeholder": "[TYPE HERE]"
+        }
+      ],
+      "crossRef": [
+        "O-30"
+      ]
+    },
+    {
+      "id": "RU-07",
+      "section": "RULES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "5 vague rules — make them precise (bot needs exact tests)",
+      "context": "These rules can't be machine-checked as written. Proposed precise versions:\n(a) \"Not too bold\" → Max 1 assertion per message, no jab before an isolate\n(b) \"Their words only / ASSUME NOTHING\" → Bot may only use facts from the transcript or the form; no inference about why they haven't bought yet\n(c) \"Lead quality = bot's job too\" → If form rank is ❌, bot sends a stop-line, not a handler\n(d) \"Soften the landing\" → Never start a message with a question. Always acknowledge first.\n(e) \"One message, one purpose\" → Max 1 new piece of information per message",
+      "prompt": "CONFIRM each: YES / NO — my version: [TYPE]",
+      "kind": "multi",
+      "allowOther": true,
+      "sub": [
+        {
+          "id": "RU-07-a",
+          "label": "(a) \"Not too bold\" → Max 1 assertion per message, no jab before an isolate",
+          "kind": "confirm",
+          "options": [
+            "YES",
+            "NO"
+          ],
+          "allowOther": true,
+          "fields": [
+            {
+              "label": "My version",
+              "placeholder": "[TYPE]"
+            }
+          ]
+        },
+        {
+          "id": "RU-07-b",
+          "label": "(b) \"Their words only / ASSUME NOTHING\" → Bot may only use facts from the transcript or the form; no inference about why they haven't bought yet",
+          "kind": "confirm",
+          "options": [
+            "YES",
+            "NO"
+          ],
+          "allowOther": true,
+          "fields": [
+            {
+              "label": "My version",
+              "placeholder": "[TYPE]"
+            }
+          ]
+        },
+        {
+          "id": "RU-07-c",
+          "label": "(c) \"Lead quality = bot's job too\" → If form rank is ❌, bot sends a stop-line, not a handler",
+          "kind": "confirm",
+          "options": [
+            "YES",
+            "NO"
+          ],
+          "allowOther": true,
+          "fields": [
+            {
+              "label": "My version",
+              "placeholder": "[TYPE]"
+            }
+          ]
+        },
+        {
+          "id": "RU-07-d",
+          "label": "(d) \"Soften the landing\" → Never start a message with a question. Always acknowledge first.",
+          "kind": "confirm",
+          "options": [
+            "YES",
+            "NO"
+          ],
+          "allowOther": true,
+          "fields": [
+            {
+              "label": "My version",
+              "placeholder": "[TYPE]"
+            }
+          ]
+        },
+        {
+          "id": "RU-07-e",
+          "label": "(e) \"One message, one purpose\" → Max 1 new piece of information per message",
+          "kind": "confirm",
+          "options": [
+            "YES",
+            "NO"
+          ],
+          "allowOther": true,
+          "fields": [
+            {
+              "label": "My version",
+              "placeholder": "[TYPE]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OUT-01",
+      "section": "OUTCOMES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Post-call opener — \"And Salomé…\" vs \"Hey [name] Salomé…\"",
+      "context": "SCRIPT-VERBATIM (12-02): \"And Salomé filled me in on your call.\"\nLive booking doc: \"Hey [name] Salomé filled me in on your call.\"\nThis fires as the first message after every call.",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "\"And Salomé filled me in on your call.\"",
+        "\"Hey [name] Salomé filled me in on your call.\""
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "OUT-02",
+      "section": "OUTCOMES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": true,
+      "title": "Corrupt characters — what were the ?? in blocks 7 and 7b?",
+      "context": "Block 7 (NO-SHOW): \"…you keep going with the challenge ??\"\nBlock 7b (SECOND NO-SHOW): \"…I'll check in with you on [date] ??\"\nThe ?? is an unrendered emoji. Bot cannot send these lines as-is.",
+      "prompt": "What was the intended emoji/punctuation?",
+      "kind": "text",
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "Block 7",
+          "placeholder": "🙏 / . / ! / other"
+        },
+        {
+          "label": "Block 7b",
+          "placeholder": "[TYPE HERE]"
+        }
+      ]
+    },
+    {
+      "id": "OUT-03",
+      "section": "OUTCOMES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Think-block opener — not B-approved",
+      "context": "Current live doc: \"Of course. What specifically do you want to think through?\"\nFlagged \"not Hormozi\" in 11-20 notes, never locked by B.",
+      "prompt": "PICK ONE:",
+      "kind": "pick",
+      "options": [
+        "Lock it as-is — \"Of course. What specifically do you want to think through?\""
+      ],
+      "allowOther": true,
+      "fields": [
+        {
+          "label": "Replace",
+          "placeholder": "[TYPE YOUR VERSION]"
+        }
+      ]
+    },
+    {
+      "id": "OUT-04",
+      "section": "OUTCOMES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Outcome 4c Elite framing — not approved",
+      "context": "Live booking doc 4c (\"not sure it'd work\") has an Elite framing line flagged \"NOT explicitly approved\" in 11-22 notes.",
+      "prompt": "Show me the full current line, then lock or replace it  SHOW ME / REPLACE:",
+      "kind": "pick",
+      "options": [
+        "SHOW ME"
+      ],
+      "allowOther": true,
+      "fields": [
+        {
+          "label": "REPLACE",
+          "placeholder": "[TYPE HERE]"
+        }
+      ]
+    },
+    {
+      "id": "OUT-05",
+      "section": "OUTCOMES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Block 6 UQ confirmed timing — what interval is [date]?",
+      "context": "Block 6 fires when lead said yes on call but date unknown. References \"[date]\" with no interval.\nSCRIPT-VERBATIM says \"2–4 weeks out\" for FU generally.\nDominika case (12-04): \"3-month check-in cadence\" for long-term nurture.",
+      "prompt": "For block 6 specifically (they said yes, just no date yet):",
+      "kind": "pick",
+      "options": [
+        "[date] = 2–4 weeks"
+      ],
+      "allowOther": true,
+      "fields": [
+        {
+          "label": "[date] = OTHER",
+          "placeholder": "[TYPE HERE]"
+        }
+      ]
+    },
+    {
+      "id": "OUT-06",
+      "section": "OUTCOMES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": true,
+      "title": "Rule-breaks in YOUR OWN locked lines — scope decisions",
+      "context": "Three of your locked lines contain banned words:\n  (a) Remorse msg 2: \"And honestly,\" → banned \"honestly\"\n  (b) Remorse msg 4: \"so you're not paying anything more out of pocket\" → banned \"paying\"\n  (c) Nic salary-trigger: \"No pressure from our side at all.\" → banned \"no pressure\"\n  (d) NOT RESPONDING block: \"quick one before your call\" → banned \"quick one\"",
+      "prompt": "For each — FIX IT (I'll draft) or GRANT EXCEPTION (document in messaging-style.md):",
+      "kind": "multi",
+      "allowOther": false,
+      "sub": [
+        {
+          "id": "OUT-06-a",
+          "label": "(a) Remorse msg 2 \"honestly\"",
+          "kind": "pick",
+          "options": [
+            "FIX",
+            "EXCEPTION"
+          ],
+          "allowOther": false
+        },
+        {
+          "id": "OUT-06-b",
+          "label": "(b) Remorse msg 4 \"paying\"",
+          "kind": "pick",
+          "options": [
+            "FIX",
+            "EXCEPTION"
+          ],
+          "allowOther": false
+        },
+        {
+          "id": "OUT-06-c",
+          "label": "(c) Nic \"no pressure\"",
+          "kind": "pick",
+          "options": [
+            "FIX",
+            "EXCEPTION"
+          ],
+          "allowOther": false
+        },
+        {
+          "id": "OUT-06-d",
+          "label": "(d) NOT RESPONDING \"quick one\"",
+          "kind": "pick",
+          "options": [
+            "FIX",
+            "EXCEPTION"
+          ],
+          "allowOther": false
+        }
+      ],
+      "crossRef": [
+        "O-11",
+        "O-15",
+        "RU-02"
+      ]
+    },
+    {
+      "id": "OUT-07",
+      "section": "OUTCOMES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Bereavement case — no verbatim line",
+      "context": "Fabian (11-26): B used a custom condolence line + soft reschedule.\nNo locked verbatim for bereavement anywhere.",
+      "prompt": "Lock the bereavement line:",
+      "kind": "text",
+      "allowOther": false,
+      "fields": [
+        {
+          "label": "Bereavement line",
+          "placeholder": "[TYPE HERE]"
+        }
+      ],
+      "example": "Example frame: \"So sorry to hear that. Take all the time you need. When things settle, we're here — just message us and we'll sort the booking.\""
+    },
+    {
+      "id": "OUT-08",
+      "section": "OUTCOMES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": true,
+      "title": "Doc patches needed — confirm all in one shot",
+      "context": "5 items I'll port from memory into the live outcomes doc once you confirm:\n(a) Lesia no-show sub-case → block 7 (locked 11-23, TODO never done)\n(b) Julia/Sarah post-call price-range + no-guarantee sub-case → block 4a (locked 11-23)\n(c) Mary Beth \"too expensive for normal people\" escalation chain → block 4a (locked 11-25)\n(d) Reminder lines shortening → update booking-script-verbatim.md (B edited 12-04)\n(e) Julia split sub-case, Mary Beth \"pay from profits\" chain, haggler + \"0 investment\" (B-final in memory, not in doc)",
+      "prompt": "CONFIRM ALL 5: YES / NO (or list which ones to hold)",
+      "kind": "multi",
+      "allowOther": true,
+      "fields": [
+        {
+          "label": "Which ones to hold",
+          "placeholder": "list which ones to hold"
+        }
+      ],
+      "sub": [
+        {
+          "id": "OUT-08-a",
+          "label": "(a) Lesia no-show sub-case → block 7 (locked 11-23, TODO never done)",
+          "kind": "confirm",
+          "options": [
+            "YES",
+            "NO"
+          ],
+          "allowOther": false
+        },
+        {
+          "id": "OUT-08-b",
+          "label": "(b) Julia/Sarah post-call price-range + no-guarantee sub-case → block 4a (locked 11-23)",
+          "kind": "confirm",
+          "options": [
+            "YES",
+            "NO"
+          ],
+          "allowOther": false
+        },
+        {
+          "id": "OUT-08-c",
+          "label": "(c) Mary Beth \"too expensive for normal people\" escalation chain → block 4a (locked 11-25)",
+          "kind": "confirm",
+          "options": [
+            "YES",
+            "NO"
+          ],
+          "allowOther": false
+        },
+        {
+          "id": "OUT-08-d",
+          "label": "(d) Reminder lines shortening → update booking-script-verbatim.md (B edited 12-04)",
+          "kind": "confirm",
+          "options": [
+            "YES",
+            "NO"
+          ],
+          "allowOther": false
+        },
+        {
+          "id": "OUT-08-e",
+          "label": "(e) Julia split sub-case, Mary Beth \"pay from profits\" chain, haggler + \"0 investment\" (B-final in memory, not in doc)",
+          "kind": "confirm",
+          "options": [
+            "YES",
+            "NO"
+          ],
+          "allowOther": false
+        }
+      ],
+      "crossRef": [
+        "P-14",
+        "P-15",
+        "P-16"
+      ]
+    },
+    {
+      "id": "EX-01",
+      "section": "EXAMPLES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "RP3 isolate score — which ruling wins?",
+      "context": "RP3 (22-Nov): isolate scored ❌.\n12-03 lock: \"ALWAYS isolate.\"\nIf the 12-03 lock is correct, RP3 is actively teaching Bev the wrong thing.",
+      "prompt": "Confirm: RP3 score for the isolate step should be:",
+      "kind": "pick",
+      "options": [
+        "Changed to ✅ — the 12-03 lock means isolating there was correct",
+        "Left as ❌ — the RP3 judgment was right, 12-03 lock needs scope (see RU-01 above)"
+      ],
+      "allowOther": true,
+      "crossRef": [
+        "RU-01"
+      ]
+    },
+    {
+      "id": "EX-02",
+      "section": "EXAMPLES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "RP2 not-watched opener — still open",
+      "context": "RP2 flags the not-watched opener wording as an open question. Never resolved.",
+      "prompt": "Show me the RP2 not-watched line and I'll rule on it  YES / SKIP FOR NOW",
+      "kind": "pick",
+      "options": [
+        "YES",
+        "SKIP FOR NOW"
+      ],
+      "allowOther": false
+    },
+    {
+      "id": "EX-03",
+      "section": "EXAMPLES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Coverage gaps — 14 nodes/objections with ZERO examples",
+      "context": "Top priority gaps (bot has nothing to learn from):\n  1. 2e TIME objection — no completed examples\n  2. 2f AUTHORITY/PARTNER — no completed examples\n  3. 🟢 Msg1 current version — no clean RPs (both RP1/RP2 use the old opener)\n  4. 2c diagnostic branch — no examples\n  5. 2d DIY — no completed examples\n  6. 2b Msg3 → 🔴 close — no examples\n  7. Remorse msgs 1–4 (full sequence) — no clean start-to-finish example\n  8. Outcome 7b Lesia (second no-show) — no example\n\nThese become the eval-set gap list for Phase C. Flag to generate RP scenarios for them?",
+      "prompt": "CONFIRM: flag these as Phase C eval priorities  YES / NO",
+      "kind": "confirm",
+      "options": [
+        "YES",
+        "NO"
+      ],
+      "allowOther": false
+    },
+    {
+      "id": "EX-04",
+      "section": "EXAMPLES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": false,
+      "title": "Cases where B ruled and it became a rule — log them",
+      "context": "7 cases sourced a locked rule but are not in gate-outcomes-log as examples:\nMarlene, Jeremy Tok, Lesia, Shelby Carrasco, Kelli, Julie \"funnel loses me\", Haylee\nThe rule exists; the case that caused it doesn't.",
+      "prompt": "Should I add stub entries for these in gate-outcomes-log?",
+      "kind": "pick",
+      "options": [
+        "YES — add stubs with: lead name, date, rule sourced, note \"case details needed\"",
+        "NO — log the rule only, not the case"
+      ],
+      "allowOther": true
+    },
+    {
+      "id": "EX-05",
+      "section": "EXAMPLES",
+      "owner": "B",
+      "status": "🟠",
+      "ruleBreak": true,
+      "title": "Shelby Carrasco remorse msg 1 — rule-break",
+      "context": "Remorse msg 1 (locked) contains \"spend\" twice. Already flagged at F-12 above.\nShelby's case is what sourced this block.",
+      "prompt": "Already handled at F-12. Mark it seen: SEEN / DUPLICATE — ignore here",
+      "kind": "info",
+      "duplicateOf": "F-12",
+      "options": [
+        "SEEN"
+      ],
+      "allowOther": false,
+      "crossRef": [
+        "F-12"
+      ]
+    }
+  ]
+}
