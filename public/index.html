@@ -46,9 +46,9 @@ footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px sol
 .row2{display:flex;gap:6px;margin-top:8px}.row2 select{flex:1;font:inherit;font-size:13px;padding:7px;border:1px solid var(--line);border-radius:8px;background:#fff}
 </style></head><body>
 <header>
- <div class="tabs"><a class="tab" href="/bible" style="text-decoration:none;color:inherit">📖 Bible</a><span class="tab on" data-tab="dec">Decisions</span><span class="tab" data-tab="ex">Examples <small id="exn"></small></span></div>
- <h1 id="h1">FFC Setter Bible — Decisions</h1>
- <div class="bar"><i id="bar"></i></div>
+ <div class="tabs"><a class="tab" href="/bible" style="text-decoration:none;color:inherit">📖 Bible</a><span class="tab on" data-tab="ex">Examples <small id="exn"></small></span></div>
+ <h1 id="h1">FFC Setter Bible — Examples</h1>
+ <div class="bar" style="display:none"><i id="bar"></i></div>
  <div class="sub"><span id="prog">loading…</span><span class="who">I am <select id="who"><option>B</option><option>Michael</option></select></span></div>
  <div class="chips" id="chips"></div>
  <input class="search" id="q" placeholder="Search items, codes, words…">
@@ -126,7 +126,7 @@ function renderChips(){$('#chips').innerHTML=FILTERS.map(([k,l])=>`<span class="
 $('#q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render()});$('#save').onclick=()=>{clearTimeout(timer);save()};
 window.addEventListener('beforeunload',e=>{if(Object.keys(dirty).length){e.preventDefault();e.returnValue=''}});
 // ===== EXAMPLES TAB =====
-let EX=[],EDITS={},exDirty={},exTimer=null,TAB=location.hash==='#ex'?'ex':'dec';
+let EX=[],EDITS={},exDirty={},exTimer=null,TAB='ex';
 const ef={node:'',stage:'',verdict:'',lead:'',state:'',q:''};
 function ed(id){return EDITS[id]||{}}
 function exMatches(x){const e=ed(x.id);if(ef.node&&x.node!==ef.node)return false;if(ef.stage&&x.stage!==ef.stage)return false;if(ef.lead&&x.lead!==ef.lead)return false;
@@ -169,7 +169,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('.tab');if(t){if(
 document.addEventListener('input',e=>{const c=e.target.closest('.ex-card');if(!c)return;const r=e.target.dataset.exrole;if(r==='final'||r==='note'){setEdit(c.dataset.ex,{[r]:e.target.value});c.classList.add('edited')}});
 ['fNode','fStage','fVerdict','fLead','fState'].forEach(id=>$('#'+id).addEventListener('change',e=>{ef[id.slice(1).toLowerCase()]=e.target.value;renderEx()}));
 $('#exq').addEventListener('input',e=>{ef.q=e.target.value.trim().toLowerCase();renderEx()});
-function switchTab(t){TAB=t;location.hash=t==='ex'?'#ex':'';document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x.dataset.tab===t));
+function switchTab(t){t='ex';TAB=t;location.hash=t==='ex'?'#ex':'';document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x.dataset.tab===t));
  const dec=t==='dec';$('#h1').textContent=dec?'FFC Setter Bible — Decisions':'FFC Setter Bible — Examples';$('#chips').style.display=dec?'':'none';$('#q').style.display=dec?'':'none';$('#exfilters').style.display=dec?'none':'';
  if(dec){render();const total=ITEMS.length,done=ITEMS.filter(it=>isDone(it,get(it.id))).length;$('#prog').textContent=`${done}/${total} answered`}else renderEx();window.scrollTo(0,0)}
 $('#save').onclick=()=>{clearTimeout(timer);clearTimeout(exTimer);save();saveEx()};
